@@ -12,3 +12,7 @@ Chạy từ thư mục gốc bằng Python 3 với `python layout/build.py`. Sin
 - Q2–Q9 từ X20 đến X132, Y4, bước 16 mm. Cần xác minh mặt áp nhôm và cao độ. 4 vòng cắt trong Ø3,2 mm tại X5/155 Y5/105, cần kiểm tra cách EasyEDA nhận đường bao và dung sai gia công. CN tín hiệu thành hai hàng phía dưới. U5 và CN5 ở vùng cầu H. MCU ở giữa phía dưới, nguồn bên trái, giao tiếp bên phải.
 - Người dùng chọn giữ footprint gốc để thử. Chưa biết thời gian xung. Không phát hành Gerber. Thử nhập bản sao trong EasyEDA Pro 4.1.140, kiểm tra PCB1, đường bao, test point, nhãn, chân và liên kết schematic. Rà cụm gate (nhất là R33), tụ lọc, chiều giắc, Hall và footprint thực. Đối chiếu chân U1 với netlist vì mô tả nguồn trong mục 5.4 khác dữ liệu chân 15/16 và 28/29.
 - Chưa đi dây hoặc đổ đồng. Cần giải quyết khe MOSFET, kiểm tra dòng RMS, dải đo Hall, dòng giắc và nhiệt trước khi chốt. Tiếp theo tối ưu vị trí, đi vòng chuyển mạch, pha và hồi dòng, nguồn, analog, logic theo DESIGN_RULES.md, xác minh DRC và kết nối trong EasyEDA.
+
+## Mốc 3 · V2 150 × 90 mm
+
+Đã lưu đủ 3 phương án được yêu cầu ở v2/. Đọc v2/README.md trước khi tiếp tục. V1 đã mở thành công theo ảnh người dùng. V2.2 là ứng viên để rà, còn 85 kết nối thiếu trên 62 mạng. Chưa xác nhận import LINE/VIA, mirror Bottom hay DRC. Rà trên EasyEDA trước khi quyết định vòng khác. Không xuất sản xuất.

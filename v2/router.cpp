@@ -38,8 +38,23 @@ int dista[N],prevv[N],seen[N],stamp;
 int delta[]={1,-1,W,-W,W+1,W-1,-W+1,-W-1};
 struct Node{int score,cost,v;bool operator<(const Node&o)const{return score!=o.score?score>o.score:cost<o.cost;}};
 int strategy;
+map<string,string> parent;
+map<string,vector<int>> tree;
+string root(string a){
+ if(!parent.count(a)||parent[a]==a)return a;
+ return parent[a]=root(parent[a]);
+}
+void join(string a,string b){
+ a=root(a);b=root(b);if(a==b)return;
+ if(tree[a].size()<tree[b].size())swap(a,b);
+ tree[a].insert(tree[a].end(),tree[b].begin(),tree[b].end());tree.erase(b);parent[b]=a;
+}
+int target[N];
+bool repair=false;
 bool route(Net& net,Pin a,Pin b,float width,float space,bool allowVia){
  ++stamp;
+ if(root(a.ref)==root(b.ref))return true;
+ if(repair&&tree[root(a.ref)].size()>tree[root(b.ref)].size())swap(a,b);
  int id=net.id,goal=b.idx(),src=a.idx(),margin=ceil((width/2+(net.group==0?1.:.42))*10);
  auto heuristic=[&](int u){int x=abs(X(goal)-X(u)),y=abs(Y(goal)-Y(u));return 10*max(x,y)+4*min(x,y);};
  auto ok=[&](int u){return X(u)>=margin&&X(u)<W-margin&&Y(u)>=margin&&Y(u)<H-margin&&cells[u].ok(id,width/2,space);};
@@ -51,14 +66,19 @@ bool route(Net& net,Pin a,Pin b,float width,float space,bool allowVia){
  };
  if(ok(src))relax(src,-1,0);
  if(a.l==3&&ok(src+S))relax(src+S,-1,0);
- if(!ok(goal)&&!(b.l==3&&ok(goal+S)))return false;
+ if(repair){
+  for(int p:tree[root(a.ref)])if(ok(p))relax(p,-1,0);
+  for(int p:tree[root(b.ref)])target[p]=stamp;
+ }else if(!ok(goal)&&!(b.l==3&&ok(goal+S)))return false;
  int steps=0;
  while(!pq.empty()){
   auto [f,g,v]=pq.top();pq.pop();if(g!=dista[v])continue;
-  if(++steps>(net.group==0?350000:70000))break;
-  if(v==goal||(b.l==3&&v==goal+S)){
+  if(++steps>(repair?410000:net.group==0?350000:70000))break;
+  if(target[v]==stamp||v==goal||(b.l==3&&v==goal+S)){
    vector<int> path;for(int p=v;p!=-1;p=prevv[p])path.push_back(p);
    reverse(path.begin(),path.end());
+   join(a.ref,b.ref);
+   auto &pts=tree[root(a.ref)];pts.insert(pts.end(),path.begin(),path.end());
    int last=path[0];
    for(int i=0;i<(int)path.size();i++){
     int p=path[i];
@@ -93,6 +113,7 @@ int main(int argc,char**argv){
   auto&n=nets[name];if(!n.id)n.id=nets.size();
   n.name=name;n.group=c;n.width=width;n.space=space;n.pins.push_back({ref,x,y,l});
   mark(n.id,l,x,y,w/2,h/2,0,.18,true);
+  int pt=n.pins.back().idx();tree[ref].push_back(pt);if(l==3)tree[ref].push_back(pt+S);
  }
  for(int i:{5,145})for(int j:{5,85})mark(-5,3,i,j,0,0,3.25,.85,true);
  for(auto &[key,n]:nets)for(auto&p:n.pins)if(p.ref=="U34.1"||p.ref=="U10.1"||p.ref=="U15.1"){
@@ -122,6 +143,7 @@ int main(int argc,char**argv){
   }
  }
  auto priority=[](Link j){
+  if(j.rank==0&&j.len<1.5)return -1;
   if(j.rank==0)return 0;
   if(j.rank==1)return 1;
   if(strategy==2)return j.len<8?2:j.rank+1;
@@ -132,14 +154,29 @@ int main(int argc,char**argv){
   if(priority(a)!=priority(b))return priority(a)<priority(b);
   return strategy==3&&priority(a)==0?a.len>b.len:a.len<b.len;
  });
+ vector<Link> failed;
  for(auto j:jobs){
   Net&n=*j.n;float width=j.rank==0?2.5:n.group==0?.5:n.width;
-  bool done=route(n,j.a,j.b,width,n.space,width<=1);
+  // Join each parallel pair before the trunk. Approach on its outside lead.
+  bool pair=j.rank==0&&j.len<1.5;
+  if(j.rank==0&&!pair){
+   for(Pin* t:{&j.a,&j.b})if(t->ref.substr(0,4)=="U10."||t->ref.substr(0,4)=="U15."){
+    for(auto p:n.pins)if(p.ref.substr(0,4)==t->ref.substr(0,4)&&(p.ref.back()=='1'||p.ref.back()=='4'))*t=p;
+   }
+  }
+  bool done=pair?route(n,j.a,j.b,.75,.30,false):route(n,j.a,j.b,width,n.space,width<=1);
   if(!done&&j.rank==0)done=route(n,j.a,j.b,2.0,.30,false);
   if(!done&&j.rank==0)done=route(n,j.a,j.b,1.2,.30,false);
   if(!done&&j.rank==0)done=route(n,j.a,j.b,.8,.30,false);
   if(!done&&j.rank!=0&&width>.25)done=route(n,j.a,j.b,.25,min(.3f,n.space),true);
   if(!done&&j.rank!=0)done=route(n,j.a,j.b,.18,.18,true);
-  cerr<<n.name<<" "<<j.a.ref<<" "<<j.b.ref<<" "<<done<<" "<<j.rank<<"\n";
+  if(!done)failed.push_back(j);
  }
+ repair=true;
+ for(auto j:failed){
+  Net& n=*j.n;
+  if(j.rank==0)route(n,j.a,j.b,1.2,.3,false);
+  else route(n,j.a,j.b,min(.25f,n.width),.18,true);
+ }
+ for(auto j:jobs)cerr<<j.n->name<<" "<<j.a.ref<<" "<<j.b.ref<<" "<<(root(j.a.ref)==root(j.b.ref))<<" "<<j.rank<<"\n";
 }

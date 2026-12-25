@@ -47,7 +47,7 @@ size={r:bounds(r) for r in refs}
 # Coordinates in mm from the upper left, viewed from above.
 
 bottom={'U6','U11','U16','U20'}|{'R'+str(n) for n in [1,2,3,5,6,7,8,9,31,32,33,34,35,40,41,42,43,44,49,50,51,52,53,56,57,58,59,60,61,62,63,64,65,66,70,71]}
-th={r for r in fp if any(t=='PAD' and d['layerId']==12 for t,k,d,i in fp[r])}
+th={r for r in fp if any(t=='PAD' and d['hole'] for t,k,d,i in fp[r])}
 assert not bottom&th
 pos={}
 holes=[(x,y) for x in (5,145) for y in (5,85)]
@@ -112,5 +112,8 @@ while len(pos)<len(refs):
  r=max((r for r in refs if r not in pos),key=lambda r:(any(members[n]&pos.keys() and len(members[n])<16 for n in nets[r].values()),max(size[r])))
  put(r,*target(r))
 
-import pickle
-pickle.dump((pos,bottom,holes,size),open('/tmp/v2pos','wb'))
+
+import csv
+with open('v2/placement.csv','w') as f:
+ w=csv.writer(f,lineterminator='\n');w.writerow(['Ref','X_mm','Y_mm','Layer'])
+ for r,(x,y) in pos.items():w.writerow([r,x,y,2 if r in bottom else 1])

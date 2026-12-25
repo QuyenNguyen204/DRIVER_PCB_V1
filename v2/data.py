@@ -1,6 +1,11 @@
 exec(open('v2/place.py').read().split('# Coordinates')[0])
-import pickle
-pos,bottom,holes,size=pickle.load(open('/tmp/v2pos','rb'))
+import csv
+pos={};bottom=set()
+holes=[(x,y) for x in (5,145) for y in (5,85)]
+for row in csv.DictReader(open('v2/placement.csv')):
+ r=row['Ref'];pos[r]=float(row['X_mm']),float(row['Y_mm'])
+ if row['Layer']=='2':bottom.add(r)
+assert set(pos)==set(refs) and len(bottom)==40
 pads=[]
 for r,(x,y) in pos.items():
  for t,k,d,i in fp.get(r,[('PAD',None,dict(layerId=1,num='1',centerX=0,centerY=0,defaultPad=dict(width=60,height=60),padAngle=0,hole=None),0)]):

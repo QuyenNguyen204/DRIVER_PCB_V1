@@ -1,0 +1,1647 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1212" viewBox="0 -6 150 101" font-family="DejaVu Sans,sans-serif" text-anchor="middle">
+<rect y="-6" width="150" height="101" fill="#0e1b2e"/>
+<text x="75" y="-2" fill="white" font-size="2.6">DRIVER   /   V2.2   ·   Bottom   ·   150 × 90 mm   ·   Nhìn từ trên</text>
+<rect width="150" height="90" fill="#112f36" stroke="#74baa2" stroke-width=".24"/>
+<circle cx="5" cy="5" r="1.6" fill="#010c11" stroke="#76acb7" stroke-width=".12"/>
+<circle cx="5" cy="85" r="1.6" fill="#010c11" stroke="#76acb7" stroke-width=".12"/>
+<circle cx="145" cy="5" r="1.6" fill="#010c11" stroke="#76acb7" stroke-width=".12"/>
+<circle cx="145" cy="85" r="1.6" fill="#010c11" stroke="#76acb7" stroke-width=".12"/>
+<path d="M14.2 34.0L19.2 29.0" stroke="#ff735d" stroke-width="2.5" stroke-linecap="round"><title>+85V · 2.5 mm</title></path>
+<path d="M19.2 29.0L26.5 29.0" stroke="#ff735d" stroke-width="2.5" stroke-linecap="round"><title>+85V · 2.5 mm</title></path>
+<path d="M117.5 7.5L124.6 7.5" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N96 · 2.0 mm</title></path>
+<path d="M124.6 7.5L127.0 5.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N96 · 2.0 mm</title></path>
+<path d="M127.0 5.1L130.0 5.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N96 · 2.0 mm</title></path>
+<path d="M130.0 5.1L131.0 6.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N96 · 2.0 mm</title></path>
+<path d="M131.0 6.1L131.0 7.5" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N96 · 2.0 mm</title></path>
+<path d="M85.5 7.5L92.6 7.5" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>PM_B+ · 2.0 mm</title></path>
+<path d="M92.6 7.5L95.0 5.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>PM_B+ · 2.0 mm</title></path>
+<path d="M95.0 5.1L98.0 5.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>PM_B+ · 2.0 mm</title></path>
+<path d="M98.0 5.1L99.0 6.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>PM_B+ · 2.0 mm</title></path>
+<path d="M99.0 6.1L99.0 7.5" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>PM_B+ · 2.0 mm</title></path>
+<path d="M53.5 7.5L60.6 7.5" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N95 · 2.0 mm</title></path>
+<path d="M60.6 7.5L63.0 5.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N95 · 2.0 mm</title></path>
+<path d="M63.0 5.1L66.0 5.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N95 · 2.0 mm</title></path>
+<path d="M66.0 5.1L67.0 6.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N95 · 2.0 mm</title></path>
+<path d="M67.0 6.1L67.0 7.5" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N95 · 2.0 mm</title></path>
+<path d="M21.5 7.5L28.6 7.5" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M28.6 7.5L31.0 5.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M31.0 5.1L34.0 5.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M34.0 5.1L35.0 6.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M35.0 6.1L35.0 7.5" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M5.8 20.5L5.8 21.0" stroke="#ff735d" stroke-width="2.5" stroke-linecap="round"><title>+85V · 2.5 mm</title></path>
+<path d="M5.8 21.0L2.7 24.1" stroke="#ff735d" stroke-width="2.5" stroke-linecap="round"><title>+85V · 2.5 mm</title></path>
+<path d="M2.7 24.1L2.7 27.8" stroke="#ff735d" stroke-width="2.5" stroke-linecap="round"><title>+85V · 2.5 mm</title></path>
+<path d="M2.7 27.8L8.9 34.0" stroke="#ff735d" stroke-width="2.5" stroke-linecap="round"><title>+85V · 2.5 mm</title></path>
+<path d="M8.9 34.0L14.2 34.0" stroke="#ff735d" stroke-width="2.5" stroke-linecap="round"><title>+85V · 2.5 mm</title></path>
+<path d="M85.5 7.5L85.4 7.6" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>PM_B+ · 2.0 mm</title></path>
+<path d="M85.4 7.6L85.4 16.0" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>PM_B+ · 2.0 mm</title></path>
+<path d="M85.4 16.0L77.1 24.3" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>PM_B+ · 2.0 mm</title></path>
+<path d="M92.5 29.0L109.6 11.9" stroke="#ff735d" stroke-width="2.0" stroke-linecap="round"><title>+85V · 2.0 mm</title></path>
+<path d="M109.6 11.9L109.6 10.7" stroke="#ff735d" stroke-width="2.0" stroke-linecap="round"><title>+85V · 2.0 mm</title></path>
+<path d="M109.6 10.7L110.4 9.9" stroke="#ff735d" stroke-width="2.0" stroke-linecap="round"><title>+85V · 2.0 mm</title></path>
+<path d="M110.4 9.9L114.0 9.9" stroke="#ff735d" stroke-width="2.0" stroke-linecap="round"><title>+85V · 2.0 mm</title></path>
+<path d="M114.0 9.9L115.0 8.9" stroke="#ff735d" stroke-width="2.0" stroke-linecap="round"><title>+85V · 2.0 mm</title></path>
+<path d="M115.0 8.9L115.0 7.5" stroke="#ff735d" stroke-width="2.0" stroke-linecap="round"><title>+85V · 2.0 mm</title></path>
+<path d="M69.5 7.5L76.6 7.5" stroke="#7fb0bb" stroke-width="2.0" stroke-linecap="round"><title>GND · 2.0 mm</title></path>
+<path d="M76.6 7.5L81.4 2.7" stroke="#7fb0bb" stroke-width="2.0" stroke-linecap="round"><title>GND · 2.0 mm</title></path>
+<path d="M81.4 2.7L98.9 2.7" stroke="#7fb0bb" stroke-width="2.0" stroke-linecap="round"><title>GND · 2.0 mm</title></path>
+<path d="M98.9 2.7L101.5 5.3" stroke="#7fb0bb" stroke-width="2.0" stroke-linecap="round"><title>GND · 2.0 mm</title></path>
+<path d="M101.5 5.3L101.5 7.5" stroke="#7fb0bb" stroke-width="2.0" stroke-linecap="round"><title>GND · 2.0 mm</title></path>
+<path d="M37.5 7.5L44.6 7.5" stroke="#7fb0bb" stroke-width="2.0" stroke-linecap="round"><title>GND · 2.0 mm</title></path>
+<path d="M44.6 7.5L47.0 9.9" stroke="#7fb0bb" stroke-width="2.0" stroke-linecap="round"><title>GND · 2.0 mm</title></path>
+<path d="M47.0 9.9L68.5 9.9" stroke="#7fb0bb" stroke-width="2.0" stroke-linecap="round"><title>GND · 2.0 mm</title></path>
+<path d="M68.5 9.9L69.5 8.9" stroke="#7fb0bb" stroke-width="2.0" stroke-linecap="round"><title>GND · 2.0 mm</title></path>
+<path d="M69.5 8.9L69.5 7.5" stroke="#7fb0bb" stroke-width="2.0" stroke-linecap="round"><title>GND · 2.0 mm</title></path>
+<path d="M35.0 7.5L35.2 7.7" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M35.2 7.7L35.2 9.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M35.2 9.1L45.9 19.8" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M45.9 19.8L64.8 19.8" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M64.8 19.8L70.3 25.3" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M70.3 25.3L70.3 26.0" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M70.3 26.0L71.4 27.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M71.4 27.1L74.6 27.1" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M74.6 27.1L77.1 29.6" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M77.1 29.6L77.1 29.7" stroke="#ffbc50" stroke-width="2.0" stroke-linecap="round"><title>$2N97 · 2.0 mm</title></path>
+<path d="M95.5 12.0L95.5 10.8" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N81 · 0.5 mm</title></path>
+<circle cx="95.5" cy="10.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M127.5 12.0L126.4 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N82 · 0.5 mm</title></path>
+<circle cx="126.4" cy="12.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M31.5 12.0L30.4 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N83 · 0.5 mm</title></path>
+<circle cx="30.4" cy="12.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M63.5 12.0L62.4 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N84 · 0.5 mm</title></path>
+<circle cx="62.4" cy="12.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M79.5 12.0L78.4 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N89 · 0.5 mm</title></path>
+<circle cx="78.4" cy="12.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M111.5 12.0L111.5 12.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N90 · 0.25 mm</title></path>
+<path d="M111.5 12.8L110.6 13.7" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N90 · 0.25 mm</title></path>
+<circle cx="110.6" cy="13.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M47.5 12.0L47.5 12.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N91 · 0.25 mm</title></path>
+<path d="M47.5 12.8L46.6 13.7" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N91 · 0.25 mm</title></path>
+<circle cx="46.6" cy="13.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M53.3 18.0L51.7 16.4" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$1N295 · 0.25 mm</title></path>
+<path d="M51.7 16.4L51.7 15.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$1N295 · 0.25 mm</title></path>
+<path d="M49.5 15.0L49.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N100 · 0.5 mm</title></path>
+<path d="M113.5 15.0L113.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N101 · 0.5 mm</title></path>
+<path d="M97.5 15.0L97.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N85 · 0.5 mm</title></path>
+<path d="M65.5 15.0L65.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N86 · 0.5 mm</title></path>
+<path d="M33.5 15.0L33.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N87 · 0.5 mm</title></path>
+<path d="M129.5 15.0L129.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N88 · 0.5 mm</title></path>
+<path d="M81.5 15.0L81.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N98 · 0.5 mm</title></path>
+<circle cx="11.3" cy="14.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M11.3 14.7L11.3 13.8" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N93 · 0.5 mm</title></path>
+<path d="M11.3 13.8L11.0 13.5" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N93 · 0.5 mm</title></path>
+<path d="M15.5 12.0L12.9 12.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N92 · 0.25 mm</title></path>
+<path d="M12.9 12.0L12.8 12.1" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N92 · 0.25 mm</title></path>
+<circle cx="12.8" cy="12.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="115.5" cy="20.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M115.5 20.7L114.5 21.7" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N106 · 0.5 mm</title></path>
+<path d="M114.5 21.7L114.5 22.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N106 · 0.5 mm</title></path>
+<circle cx="51.7" cy="22.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M51.7 22.0L50.5 22.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N108 · 0.5 mm</title></path>
+<circle cx="42.7" cy="51.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M42.7 51.4L39.1 51.4" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$1N299 · 0.25 mm</title></path>
+<path d="M39.1 51.4L38.2 50.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$1N299 · 0.25 mm</title></path>
+<circle cx="62.4" cy="12.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M62.4 12.9L63.3 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N84 · 0.5 mm</title></path>
+<path d="M63.3 12.0L63.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N84 · 0.5 mm</title></path>
+<path d="M96.5 7.5L96.5 10.9" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N81 · 0.5 mm</title></path>
+<path d="M96.5 10.9L95.5 11.9" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N81 · 0.5 mm</title></path>
+<path d="M95.5 11.9L95.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N81 · 0.5 mm</title></path>
+<path d="M80.5 7.5L80.5 10.2" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N89 · 0.5 mm</title></path>
+<path d="M80.5 10.2L79.5 11.2" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N89 · 0.5 mm</title></path>
+<path d="M79.5 11.2L79.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N89 · 0.5 mm</title></path>
+<circle cx="105.3" cy="18.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M105.3 18.6L111.5 12.4" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N90 · 0.25 mm</title></path>
+<path d="M111.5 12.4L111.5 12.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N90 · 0.25 mm</title></path>
+<circle cx="44.3" cy="10.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M44.3 10.4L45.9 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N91 · 0.5 mm</title></path>
+<path d="M45.9 12.0L47.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N91 · 0.5 mm</title></path>
+<path d="M32.5 7.5L32.5 10.9" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N83 · 0.5 mm</title></path>
+<path d="M32.5 10.9L31.5 11.9" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N83 · 0.5 mm</title></path>
+<path d="M31.5 11.9L31.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N83 · 0.5 mm</title></path>
+<path d="M16.5 7.5L16.5 10.2" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N92 · 0.5 mm</title></path>
+<path d="M16.5 10.2L15.5 11.2" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N92 · 0.5 mm</title></path>
+<path d="M15.5 11.2L15.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N92 · 0.5 mm</title></path>
+<path d="M128.5 7.5L128.5 10.9" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N82 · 0.5 mm</title></path>
+<path d="M128.5 10.9L127.5 11.9" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N82 · 0.5 mm</title></path>
+<path d="M127.5 11.9L127.5 12.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N82 · 0.5 mm</title></path>
+<path d="M17.5 12.0L17.2 12.3" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N99 · 0.5 mm</title></path>
+<path d="M17.2 12.3L17.2 13.1" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N99 · 0.5 mm</title></path>
+<path d="M17.2 13.1L16.5 13.8" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N99 · 0.5 mm</title></path>
+<path d="M16.5 13.8L13.3 13.8" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N99 · 0.5 mm</title></path>
+<path d="M13.3 13.8L13.0 13.5" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N99 · 0.5 mm</title></path>
+<circle cx="84.4" cy="20.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M84.4 20.1L83.0 21.5" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N107 · 0.5 mm</title></path>
+<path d="M83.0 21.5L83.0 22.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N107 · 0.5 mm</title></path>
+<path d="M85.5 7.5L86.5 8.5" stroke="#ffbc50" stroke-width="0.5" stroke-linecap="round"><title>PM_B+ · 0.5 mm</title></path>
+<path d="M86.5 8.5L86.4 8.6" stroke="#ffbc50" stroke-width="0.5" stroke-linecap="round"><title>PM_B+ · 0.5 mm</title></path>
+<path d="M86.4 8.6L86.4 12.5" stroke="#ffbc50" stroke-width="0.5" stroke-linecap="round"><title>PM_B+ · 0.5 mm</title></path>
+<path d="M86.4 12.5L86.1 12.8" stroke="#ffbc50" stroke-width="0.5" stroke-linecap="round"><title>PM_B+ · 0.5 mm</title></path>
+<circle cx="86.1" cy="12.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M38.2 50.5L38.2 51.9" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$1N299 · 0.5 mm</title></path>
+<path d="M38.2 51.9L36.0 54.1" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$1N299 · 0.5 mm</title></path>
+<path d="M36.0 54.1L34.3 54.1" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$1N299 · 0.5 mm</title></path>
+<circle cx="34.3" cy="54.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="88.8" cy="14.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M88.8 14.6L86.9 16.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N105 · 0.25 mm</title></path>
+<path d="M86.9 16.5L86.9 18.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N105 · 0.25 mm</title></path>
+<circle cx="86.9" cy="18.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="121.8" cy="14.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M121.8 14.7L113.8 14.7" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>$2N101 · 0.18 mm</title></path>
+<path d="M113.8 14.7L113.5 15.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>$2N101 · 0.18 mm</title></path>
+<circle cx="82.6" cy="16.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M82.6 16.3L81.5 15.2" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>$2N98 · 0.18 mm</title></path>
+<path d="M81.5 15.2L81.5 15.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>$2N98 · 0.18 mm</title></path>
+<circle cx="57.8" cy="14.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M57.8 14.7L49.8 14.7" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>$2N100 · 0.18 mm</title></path>
+<path d="M49.8 14.7L49.5 15.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>$2N100 · 0.18 mm</title></path>
+<circle cx="33.5" cy="16.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M33.5 16.2L33.5 15.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N87 · 0.5 mm</title></path>
+<circle cx="91.8" cy="20.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M91.8 20.3L95.8 16.3" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N85 · 0.5 mm</title></path>
+<path d="M95.8 16.3L96.3 16.3" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N85 · 0.5 mm</title></path>
+<path d="M96.3 16.3L97.5 15.1" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N85 · 0.5 mm</title></path>
+<path d="M97.5 15.1L97.5 15.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N85 · 0.5 mm</title></path>
+<circle cx="65.5" cy="16.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M65.5 16.2L65.5 15.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N86 · 0.5 mm</title></path>
+<circle cx="129.5" cy="16.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M129.5 16.2L129.5 15.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N88 · 0.5 mm</title></path>
+<circle cx="25.8" cy="14.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M25.8 14.7L23.1 12.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>$2N99 · 0.18 mm</title></path>
+<path d="M23.1 12.0L17.5 12.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>$2N99 · 0.18 mm</title></path>
+<circle cx="20.7" cy="15.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M20.7 15.5L20.7 21.8" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N109 · 0.5 mm</title></path>
+<path d="M20.7 21.8L20.5 22.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$2N109 · 0.5 mm</title></path>
+<path d="M38.2 50.5L38.2 47.6" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$1N299 · 0.5 mm</title></path>
+<path d="M38.2 47.6L42.3 43.5" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$1N299 · 0.5 mm</title></path>
+<path d="M42.3 43.5L42.6 43.5" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$1N299 · 0.5 mm</title></path>
+<path d="M42.6 43.5L43.3 42.8" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$1N299 · 0.5 mm</title></path>
+<path d="M43.3 42.8L43.3 42.0" stroke="#52bbf3" stroke-width="0.5" stroke-linecap="round"><title>$1N299 · 0.5 mm</title></path>
+<circle cx="43.0" cy="9.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M43.0 9.6L43.0 11.1" stroke="#ff735d" stroke-width="0.25" stroke-linecap="round"><title>+85V · 0.25 mm</title></path>
+<path d="M43.0 11.1L45.8 13.9" stroke="#ff735d" stroke-width="0.25" stroke-linecap="round"><title>+85V · 0.25 mm</title></path>
+<path d="M45.8 13.9L45.8 15.2" stroke="#ff735d" stroke-width="0.25" stroke-linecap="round"><title>+85V · 0.25 mm</title></path>
+<path d="M45.8 15.2L48.6 18.0" stroke="#ff735d" stroke-width="0.25" stroke-linecap="round"><title>+85V · 0.25 mm</title></path>
+<path d="M48.6 18.0L51.7 18.0" stroke="#ff735d" stroke-width="0.25" stroke-linecap="round"><title>+85V · 0.25 mm</title></path>
+<path d="M53.3 15.5L53.3 16.1" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$1N296 · 0.25 mm</title></path>
+<path d="M53.3 16.1L52.9 16.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$1N296 · 0.25 mm</title></path>
+<circle cx="52.9" cy="16.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="49.5" cy="25.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M49.5 25.8L41.7 33.6" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$1N296 · 0.25 mm</title></path>
+<path d="M41.7 33.6L41.7 42.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$1N296 · 0.25 mm</title></path>
+<circle cx="13.3" cy="59.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M13.3 59.3L14.2 59.3" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N25 · 1.0 mm</title></path>
+<path d="M14.2 59.3L14.5 59.0" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N25 · 1.0 mm</title></path>
+<circle cx="23.3" cy="20.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M23.3 20.6L23.3 21.8" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M23.3 21.8L23.5 22.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<circle cx="25.4" cy="23.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M25.4 23.5L25.4 22.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N113 · 0.2 mm</title></path>
+<path d="M25.4 22.8L25.7 22.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N113 · 0.2 mm</title></path>
+<path d="M16.5 44.5L16.5 43.1" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+24V · 0.8 mm</title></path>
+<circle cx="16.5" cy="43.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M14.5 59.0L14.8 58.7" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N25 · 1.0 mm</title></path>
+<path d="M14.8 58.7L14.8 58.5" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N25 · 1.0 mm</title></path>
+<path d="M14.8 58.5L15.5 57.8" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N25 · 1.0 mm</title></path>
+<circle cx="15.5" cy="57.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M17.5 59.0L17.5 57.6" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<circle cx="17.5" cy="57.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="13.3" cy="45.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M13.3 45.9L13.3 44.7" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N26 · 1.0 mm</title></path>
+<path d="M13.3 44.7L13.5 44.5" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N26 · 1.0 mm</title></path>
+<path d="M39.8 50.5L40.1 50.2" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M40.1 50.2L40.1 49.3" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="40.1" cy="49.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M18.7 64.5L16.8 64.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N13 · 0.2 mm</title></path>
+<path d="M36.3 51.5L36.3 50.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="36.3" cy="50.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="35.4" cy="50.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M35.4 50.5L36.3 51.4" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M36.3 51.4L36.3 51.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="87.4" cy="23.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M87.4 23.1L86.3 22.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M86.3 22.0L86.0 22.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<circle cx="50.5" cy="16.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M50.5 16.1L49.9 16.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N7 · 0.2 mm</title></path>
+<path d="M49.9 16.1L49.8 16.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N7 · 0.2 mm</title></path>
+<path d="M49.8 16.2L48.7 16.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N7 · 0.2 mm</title></path>
+<path d="M48.7 16.2L47.5 15.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N7 · 0.2 mm</title></path>
+<circle cx="32.4" cy="13.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M32.4 13.9L31.5 14.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N8 · 0.2 mm</title></path>
+<path d="M31.5 14.8L31.5 15.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N8 · 0.2 mm</title></path>
+<circle cx="64.4" cy="13.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M64.4 13.9L63.5 14.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N6 · 0.2 mm</title></path>
+<path d="M63.5 14.8L63.5 15.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N6 · 0.2 mm</title></path>
+<circle cx="128.4" cy="13.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M128.4 13.9L127.5 14.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N2 · 0.2 mm</title></path>
+<path d="M127.5 14.8L127.5 15.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N2 · 0.2 mm</title></path>
+<circle cx="110.4" cy="15.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M110.4 15.0L111.5 15.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N3 · 0.2 mm</title></path>
+<circle cx="96.4" cy="13.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M96.4 13.9L95.5 14.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N4 · 0.2 mm</title></path>
+<path d="M95.5 14.8L95.5 15.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N4 · 0.2 mm</title></path>
+<circle cx="79.1" cy="16.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M79.1 16.2L79.1 15.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N5 · 0.2 mm</title></path>
+<path d="M79.1 15.4L79.5 15.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N5 · 0.2 mm</title></path>
+<circle cx="57.7" cy="25.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M57.7 25.0L57.2 25.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N110 · 0.2 mm</title></path>
+<path d="M57.2 25.5L57.2 26.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N110 · 0.2 mm</title></path>
+<circle cx="121.7" cy="25.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M121.7 25.0L121.2 25.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N112 · 0.2 mm</title></path>
+<path d="M121.2 25.5L121.2 26.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N112 · 0.2 mm</title></path>
+<path d="M34.7 51.5L32.8 51.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N302 · 0.2 mm</title></path>
+<path d="M32.8 51.5L32.3 51.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N302 · 0.2 mm</title></path>
+<path d="M23.5 22.0L23.4 22.1" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M23.4 22.1L23.4 23.6" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<circle cx="23.4" cy="23.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M53.5 22.0L55.3 22.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<circle cx="55.3" cy="22.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M117.5 22.0L119.3 22.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<circle cx="119.3" cy="22.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="17.1" cy="66.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M17.1 66.2L15.4 64.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M15.4 64.5L15.2 64.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M17.7 48.0L17.7 49.2" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="17.7" cy="49.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="13.5" cy="63.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M13.5 63.2L14.5 62.2" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N25 · 1.0 mm</title></path>
+<path d="M14.5 62.2L14.5 62.0" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N25 · 1.0 mm</title></path>
+<path d="M14.5 62.0L14.2 61.7" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N25 · 1.0 mm</title></path>
+<path d="M14.2 61.7L14.2 61.4" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N25 · 1.0 mm</title></path>
+<path d="M14.2 61.4L13.5 60.7" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N25 · 1.0 mm</title></path>
+<circle cx="13.5" cy="60.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="16.5" cy="60.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M16.5 60.8L17.5 61.8" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<path d="M17.5 61.8L17.5 62.0" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<path d="M15.8 47.0L14.2 48.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N305 · 0.2 mm</title></path>
+<path d="M14.2 48.6L14.2 49.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N305 · 0.2 mm</title></path>
+<path d="M19.3 48.0L18.4 48.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N14 · 0.2 mm</title></path>
+<path d="M18.4 48.9L18.4 49.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N14 · 0.2 mm</title></path>
+<path d="M18.4 49.8L17.7 50.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N14 · 0.2 mm</title></path>
+<circle cx="13.3" cy="47.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M13.3 47.2L14.0 47.2" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+24V · 0.8 mm</title></path>
+<path d="M14.0 47.2L14.2 47.0" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+24V · 0.8 mm</title></path>
+<path d="M13.5 44.5L13.5 41.5" stroke="#52bbf3" stroke-width="1.0" stroke-linecap="round"><title>$3N26 · 1.0 mm</title></path>
+<path d="M16.5 41.5L16.5 44.5" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+24V · 0.8 mm</title></path>
+<circle cx="19.3" cy="47.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M19.3 47.0L19.3 48.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N14 · 0.2 mm</title></path>
+<circle cx="16.7" cy="40.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M16.7 40.0L16.7 41.1" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+24V · 0.8 mm</title></path>
+<path d="M16.7 41.1L16.5 41.3" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+24V · 0.8 mm</title></path>
+<path d="M16.5 41.3L16.5 41.5" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+24V · 0.8 mm</title></path>
+<path d="M36.3 51.5L36.1 51.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M36.1 51.5L34.8 52.8" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M34.8 52.8L33.7 52.8" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M33.7 52.8L33.0 53.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M33.0 53.5L33.0 54.7" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M33.0 54.7L33.7 55.4" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M33.7 55.4L39.8 55.4" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M39.8 55.4L43.5 51.7" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M43.5 51.7L43.5 51.1" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M43.5 51.1L42.9 50.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M42.9 50.5L40.1 50.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M40.1 50.5L40.0 50.4" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M40.0 50.4L39.9 50.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M39.9 50.5L39.8 50.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="89.1" cy="20.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M89.1 20.3L87.0 20.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N111 · 0.2 mm</title></path>
+<path d="M87.0 20.3L86.7 20.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N111 · 0.2 mm</title></path>
+<circle cx="86.7" cy="20.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="69.9" cy="66.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M69.9 66.4L69.5 66.0" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<path d="M69.5 66.0L68.3 66.0" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<circle cx="68.3" cy="66.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="54.9" cy="64.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M54.9 64.5L54.3 64.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M54.3 64.5L53.2 65.6" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<circle cx="53.2" cy="65.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="70.9" cy="61.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M70.9 61.2L72.5 59.6" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<path d="M72.5 59.6L72.5 57.0" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<circle cx="87.5" cy="19.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M87.5 19.9L87.5 20.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N111 · 0.2 mm</title></path>
+<path d="M87.5 20.1L87.3 20.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N111 · 0.2 mm</title></path>
+<path d="M87.3 20.3L87.3 21.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N111 · 0.2 mm</title></path>
+<path d="M87.3 21.9L88.2 22.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N111 · 0.2 mm</title></path>
+<path d="M88.2 22.8L88.2 25.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N111 · 0.2 mm</title></path>
+<path d="M88.2 25.0L87.2 26.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N111 · 0.2 mm</title></path>
+<circle cx="71.1" cy="67.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M71.1 67.5L77.7 67.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M77.7 67.5L77.8 67.6" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="77.8" cy="67.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="101.2" cy="53.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M101.2 53.5L101.2 51.7" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M101.2 51.7L100.0 50.5" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="100.0" cy="50.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="54.7" cy="50.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M54.7 50.5L52.2 48.0" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<path d="M52.2 48.0L51.6 48.0" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<circle cx="51.6" cy="48.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M34.7 51.5L34.7 50.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N302 · 0.2 mm</title></path>
+<path d="M34.7 50.3L36.5 48.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N302 · 0.2 mm</title></path>
+<circle cx="36.5" cy="48.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="72.6" cy="55.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M72.6 55.0L75.1 52.5" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<path d="M75.1 52.5L75.8 52.5" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<circle cx="75.8" cy="52.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="18.7" cy="62.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M18.7 62.7L18.7 64.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N13 · 0.2 mm</title></path>
+<circle cx="136.2" cy="68.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M136.2 68.8L135.1 68.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N201 · 0.2 mm</title></path>
+<path d="M135.1 68.8L133.9 67.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N201 · 0.2 mm</title></path>
+<circle cx="133.9" cy="67.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="79.8" cy="62.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M79.8 62.0L80.8 63.0" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M80.8 63.0L81.7 63.0" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="81.7" cy="63.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="64.2" cy="63.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M64.2 63.6L64.2 64.7" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>A7 · 0.18 mm</title></path>
+<path d="M64.2 64.7L66.7 67.2" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>A7 · 0.18 mm</title></path>
+<circle cx="66.7" cy="67.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="36.0" cy="64.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M36.0 64.4L33.8 62.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N739 · 0.2 mm</title></path>
+<path d="M33.8 62.2L33.8 61.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N739 · 0.2 mm</title></path>
+<circle cx="33.8" cy="61.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="73.2" cy="60.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M73.2 60.2L73.2 61.6" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>24V · 0.18 mm</title></path>
+<path d="M73.2 61.6L73.9 62.3" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>24V · 0.18 mm</title></path>
+<circle cx="73.9" cy="62.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="30.0" cy="49.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M30.0 49.8L29.6 50.2" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M29.6 50.2L29.6 51.6" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<circle cx="29.6" cy="51.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="98.8" cy="50.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M98.8 50.3L94.8 46.3" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M94.8 46.3L94.0 46.3" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="94.0" cy="46.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="29.8" cy="53.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M29.8 53.5L32.9 53.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M32.9 53.5L33.5 52.9" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M33.5 52.9L33.4 52.8" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="33.4" cy="52.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="78.3" cy="47.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M78.3 47.8L80.3 49.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>MA · 0.2 mm</title></path>
+<path d="M80.3 49.8L80.3 50.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>MA · 0.2 mm</title></path>
+<circle cx="80.3" cy="50.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="82.7" cy="62.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M82.7 62.5L84.7 60.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M84.7 60.5L84.7 58.7" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="84.7" cy="58.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="90.6" cy="56.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M90.6 56.7L92.5 58.6" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M92.5 58.6L92.5 60.2" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="92.5" cy="60.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="124.8" cy="67.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M124.8 67.0L127.4 64.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N212 · 0.2 mm</title></path>
+<circle cx="127.4" cy="64.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="57.0" cy="57.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M57.0 57.0L57.0 62.8" stroke="#ad96fa" stroke-width="0.18" stroke-linecap="round"><title>+3.3V · 0.18 mm</title></path>
+<path d="M57.0 62.8L56.9 62.9" stroke="#ad96fa" stroke-width="0.18" stroke-linecap="round"><title>+3.3V · 0.18 mm</title></path>
+<circle cx="56.9" cy="62.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="28.7" cy="52.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M28.7 52.3L26.1 54.9" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M26.1 54.9L26.1 56.6" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<circle cx="26.1" cy="56.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="31.7" cy="57.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M31.7 57.0L32.8 55.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N211 · 0.2 mm</title></path>
+<path d="M32.8 55.9L40.3 55.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N211 · 0.2 mm</title></path>
+<path d="M40.3 55.9L40.4 55.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N211 · 0.2 mm</title></path>
+<circle cx="40.4" cy="55.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="103.9" cy="55.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M103.9 55.6L105.3 54.2" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<circle cx="105.3" cy="54.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="18.4" cy="43.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M18.4 43.8L18.4 47.3" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M18.4 47.3L17.7 48.0" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="63.0" cy="67.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M63.0 67.5L60.0 64.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M60.0 64.5L57.2 64.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<circle cx="57.2" cy="64.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M19.3 50.5L21.3 52.5" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M21.3 52.5L24.6 52.5" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<circle cx="24.6" cy="52.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="23.0" cy="61.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M23.0 61.3L20.3 64.0" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M20.3 64.0L20.3 64.5" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="32.7" cy="57.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M32.7 57.6L37.7 62.6" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M37.7 62.6L37.7 63.6" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="37.7" cy="63.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="114.7" cy="47.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M114.7 47.6L114.7 53.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N113 · 0.2 mm</title></path>
+<circle cx="114.7" cy="53.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="111.6" cy="45.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M111.6 45.9L113.0 45.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N109 · 0.2 mm</title></path>
+<circle cx="113.0" cy="45.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M115.3 74.0L115.3 68.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N174 · 0.2 mm</title></path>
+<path d="M115.3 68.0L116.1 67.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N174 · 0.2 mm</title></path>
+<circle cx="116.1" cy="67.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="108.0" cy="49.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M108.0 49.3L104.2 45.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N108 · 0.2 mm</title></path>
+<path d="M104.2 45.5L102.7 45.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N108 · 0.2 mm</title></path>
+<circle cx="102.7" cy="45.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="71.3" cy="54.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M71.3 54.7L73.2 52.8" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>ADCINB3 · 0.18 mm</title></path>
+<path d="M73.2 52.8L73.2 52.5" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>ADCINB3 · 0.18 mm</title></path>
+<circle cx="73.2" cy="52.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="56.4" cy="48.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M56.4 48.8L56.4 44.4" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<path d="M56.4 44.4L58.2 42.6" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<circle cx="58.2" cy="42.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M19.3 50.5L19.1 50.7" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M19.1 50.7L21.1 52.7" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M21.1 52.7L17.5 56.3" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M17.5 56.3L17.5 59.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<circle cx="113.5" cy="57.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M113.5 57.8L113.5 65.0" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M113.5 65.0L113.9 65.4" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="113.9" cy="65.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M19.3 50.5L18.8 51.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M18.8 51.0L18.8 51.2" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M18.8 51.2L18.4 51.6" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M18.4 51.6L12.1 51.6" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M12.1 51.6L9.5 49.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<circle cx="93.9" cy="45.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M93.9 45.4L88.7 40.2" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="88.7" cy="40.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="113.1" cy="52.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M113.1 52.7L113.1 47.7" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M113.1 47.7L115.3 45.5" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="115.3" cy="45.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="61.9" cy="45.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M61.9 45.9L60.2 44.2" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M60.2 44.2L60.2 38.1" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="60.2" cy="38.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="120.8" cy="66.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M120.8 66.9L120.8 75.7" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="120.8" cy="75.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M20.3 64.5L20.1 64.7" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M20.1 64.7L20.1 65.0" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M20.1 65.0L17.8 67.3" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M17.8 67.3L13.8 67.3" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M13.8 67.3L9.5 63.0" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="105.2" cy="53.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M105.2 53.1L110.7 53.1" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M110.7 53.1L113.4 55.8" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="113.4" cy="55.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="37.5" cy="43.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M37.5 43.6L35.4 45.7" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M35.4 45.7L29.9 45.7" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="29.9" cy="45.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="42.2" cy="65.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M42.2 65.8L48.7 72.3" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M48.7 72.3L49.0 72.3" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M49.0 72.3L50.4 73.7" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<path d="M50.4 73.7L50.4 74.0" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+5V · 0.8 mm</title></path>
+<circle cx="85.6" cy="28.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M85.6 28.8L87.3 27.1" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M87.3 27.1L89.4 27.1" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M89.4 27.1L89.8 26.7" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M89.8 26.7L89.8 24.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M89.8 24.0L89.6 23.8" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<circle cx="89.6" cy="23.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M17.5 62.0L17.4 61.9" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M17.4 61.9L17.4 61.8" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M17.4 61.8L16.4 60.8" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M16.4 60.8L17.2 60.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M17.2 60.0L17.2 59.3" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M17.2 59.3L17.3 59.2" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M17.3 59.2L17.3 59.1" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M17.3 59.1L17.2 59.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M17.2 59.0L17.2 57.9" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M17.2 57.9L15.9 56.6" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M15.9 56.6L13.4 56.6" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M13.4 56.6L3.6 66.4" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M3.6 66.4L3.6 70.5" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<circle cx="3.6" cy="70.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M14.2 20.5L15.9 22.2" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+24V · 0.8 mm</title></path>
+<path d="M15.9 22.2L15.9 28.8" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+24V · 0.8 mm</title></path>
+<path d="M15.9 28.8L14.8 29.9" stroke="#ad96fa" stroke-width="0.8" stroke-linecap="round"><title>+24V · 0.8 mm</title></path>
+<circle cx="14.8" cy="29.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="24.3" cy="24.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M24.3 24.5L26.4 26.6" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M26.4 26.6L27.5 26.6" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M27.5 26.6L28.9 28.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M28.9 28.0L28.9 40.9" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M28.9 40.9L19.3 50.5" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<circle cx="86.2" cy="24.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M86.2 24.1L86.4 24.3" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<path d="M86.4 24.3L86.4 26.6" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<path d="M86.4 26.6L86.9 27.1" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<path d="M86.9 27.1L87.1 26.9" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<path d="M87.1 26.9L87.8 26.9" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<path d="M87.8 26.9L87.9 26.8" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<path d="M87.9 26.8L88.0 26.8" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<path d="M88.0 26.8L91.7 30.5" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<path d="M91.7 30.5L109.0 30.5" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<path d="M109.0 30.5L117.5 22.0" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+15V · 0.25 mm</title></path>
+<circle cx="24.3" cy="23.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M24.3 23.6L24.3 24.2" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M24.3 24.2L24.4 24.3" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M24.4 24.3L24.5 24.3" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M24.5 24.3L26.5 26.3" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M26.5 26.3L27.5 26.3" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M27.5 26.3L27.6 26.4" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M27.6 26.4L27.7 26.4" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M27.7 26.4L29.1 27.8" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M29.1 27.8L34.6 22.3" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M34.6 22.3L48.5 22.3" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M48.5 22.3L49.7 23.5" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M49.7 23.5L52.3 23.5" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M52.3 23.5L53.5 22.3" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<path d="M53.5 22.3L53.5 22.0" stroke="#ad96fa" stroke-width="0.6" stroke-linecap="round"><title>+15V · 0.6 mm</title></path>
+<circle cx="52.3" cy="61.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M52.3 61.3L42.3 61.3" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<circle cx="42.3" cy="61.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="100.5" cy="46.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M100.5 46.7L103.7 43.5" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<circle cx="103.7" cy="43.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="67.0" cy="60.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M67.0 60.3L63.4 56.7" stroke="#ad96fa" stroke-width="0.18" stroke-linecap="round"><title>+3.3V · 0.18 mm</title></path>
+<path d="M63.4 56.7L59.9 56.7" stroke="#ad96fa" stroke-width="0.18" stroke-linecap="round"><title>+3.3V · 0.18 mm</title></path>
+<circle cx="59.9" cy="56.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="106.0" cy="52.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M106.0 52.0L111.2 52.0" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<path d="M111.2 52.0L112.9 53.7" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<path d="M112.9 53.7L115.8 53.7" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<path d="M115.8 53.7L119.5 50.0" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<circle cx="119.5" cy="50.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="68.2" cy="25.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M68.2 25.9L68.2 25.6" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<path d="M68.2 25.6L66.9 24.3" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<circle cx="66.9" cy="24.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="49.7" cy="41.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M49.7 41.4L44.5 36.2" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<path d="M44.5 36.2L44.5 31.9" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<circle cx="44.5" cy="31.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="67.2" cy="63.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M67.2 63.5L67.7 63.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>DA_A · 0.18 mm</title></path>
+<path d="M67.7 63.0L75.8 63.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>DA_A · 0.18 mm</title></path>
+<path d="M75.8 63.0L76.2 62.6" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>DA_A · 0.18 mm</title></path>
+<circle cx="76.2" cy="62.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="50.0" cy="52.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M50.0 52.0L45.8 47.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>ADCINA3 · 0.25 mm</title></path>
+<path d="M45.8 47.8L45.8 47.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>ADCINA3 · 0.25 mm</title></path>
+<circle cx="45.8" cy="47.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="42.2" cy="68.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M42.2 68.9L42.2 67.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<path d="M42.2 67.0L41.3 66.1" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<path d="M41.3 66.1L41.3 61.2" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<path d="M41.3 61.2L43.7 58.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<path d="M43.7 58.8L44.2 58.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<circle cx="44.2" cy="58.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="53.1" cy="63.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M53.1 63.3L53.1 61.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M53.1 61.0L50.1 58.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M50.1 58.0L43.2 58.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M43.2 58.0L39.6 61.6" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<circle cx="39.6" cy="61.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M43.3 84.0L42.0 82.7" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M42.0 82.7L42.0 72.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<circle cx="42.0" cy="72.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="50.8" cy="55.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M50.8 55.3L50.8 46.1" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>ADCINB3 · 0.25 mm</title></path>
+<path d="M50.8 46.1L49.7 45.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>ADCINB3 · 0.25 mm</title></path>
+<circle cx="49.7" cy="45.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="68.1" cy="56.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M68.1 56.3L72.5 51.9" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>TEM · 0.18 mm</title></path>
+<path d="M72.5 51.9L72.5 45.2" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>TEM · 0.18 mm</title></path>
+<circle cx="72.5" cy="45.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="41.2" cy="70.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M41.2 70.7L41.2 66.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M41.2 66.8L38.8 64.4" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M38.8 64.4L38.8 61.3" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M38.8 61.3L42.9 57.2" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M42.9 57.2L45.2 57.2" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<circle cx="45.2" cy="57.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="59.9" cy="58.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M59.9 58.7L57.5 56.3" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>ADCINB3 · 0.18 mm</title></path>
+<path d="M57.5 56.3L53.3 56.3" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>ADCINB3 · 0.18 mm</title></path>
+<circle cx="53.3" cy="56.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M45.8 84.0L42.8 81.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<path d="M42.8 81.0L42.8 71.1" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<path d="M42.8 71.1L42.2 70.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<circle cx="42.2" cy="70.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="65.2" cy="60.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M65.2 60.1L63.5 61.8" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>TEM · 0.18 mm</title></path>
+<path d="M63.5 61.8L63.5 66.9" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>TEM · 0.18 mm</title></path>
+<path d="M63.5 66.9L63.8 67.2" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>TEM · 0.18 mm</title></path>
+<path d="M63.8 67.2L63.8 67.8" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>TEM · 0.18 mm</title></path>
+<path d="M63.8 67.8L63.3 68.3" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>TEM · 0.18 mm</title></path>
+<path d="M63.3 68.3L60.2 68.3" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>TEM · 0.18 mm</title></path>
+<path d="M60.2 68.3L59.3 67.4" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>TEM · 0.18 mm</title></path>
+<circle cx="59.3" cy="67.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="65.8" cy="63.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M65.8 63.5L65.8 60.3" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>ADCINA3 · 0.18 mm</title></path>
+<path d="M65.8 60.3L65.9 60.2" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>ADCINA3 · 0.18 mm</title></path>
+<path d="M65.9 60.2L65.9 59.9" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>ADCINA3 · 0.18 mm</title></path>
+<path d="M65.9 59.9L63.4 57.4" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>ADCINA3 · 0.18 mm</title></path>
+<path d="M63.4 57.4L59.2 57.4" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>ADCINA3 · 0.18 mm</title></path>
+<path d="M59.2 57.4L57.0 55.2" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>ADCINA3 · 0.18 mm</title></path>
+<path d="M57.0 55.2L53.2 55.2" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>ADCINA3 · 0.18 mm</title></path>
+<circle cx="53.2" cy="55.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="50.6" cy="63.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M50.6 63.5L52.2 63.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>85V · 0.25 mm</title></path>
+<path d="M52.2 63.5L52.8 64.1" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>85V · 0.25 mm</title></path>
+<path d="M52.8 64.1L53.4 64.1" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>85V · 0.25 mm</title></path>
+<path d="M53.4 64.1L53.9 63.6" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>85V · 0.25 mm</title></path>
+<path d="M53.9 63.6L53.9 59.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>85V · 0.25 mm</title></path>
+<path d="M53.9 59.5L45.0 50.6" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>85V · 0.25 mm</title></path>
+<path d="M45.0 50.6L45.0 47.2" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>85V · 0.25 mm</title></path>
+<path d="M45.0 47.2L45.5 46.7" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>85V · 0.25 mm</title></path>
+<path d="M45.5 46.7L48.5 46.7" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>85V · 0.25 mm</title></path>
+<path d="M48.5 46.7L49.3 47.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>85V · 0.25 mm</title></path>
+<circle cx="49.3" cy="47.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="38.8" cy="45.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M38.8 45.0L34.8 49.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<path d="M34.8 49.0L29.7 49.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<path d="M29.7 49.0L25.3 53.4" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<path d="M25.3 53.4L25.3 56.9" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<path d="M25.3 56.9L25.8 57.4" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<path d="M25.8 57.4L27.6 57.4" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<path d="M27.6 57.4L28.0 57.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_A · 0.25 mm</title></path>
+<circle cx="28.0" cy="57.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="45.2" cy="52.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M45.2 52.4L45.2 51.6" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>CBD_B · 0.18 mm</title></path>
+<path d="M45.2 51.6L44.4 50.8" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>CBD_B · 0.18 mm</title></path>
+<path d="M44.4 50.8L44.4 47.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>CBD_B · 0.18 mm</title></path>
+<path d="M44.4 47.0L47.9 43.5" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>CBD_B · 0.18 mm</title></path>
+<path d="M47.9 43.5L52.5 43.5" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>CBD_B · 0.18 mm</title></path>
+<circle cx="52.5" cy="43.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="67.7" cy="59.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M67.7 59.7L67.2 59.7" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M67.2 59.7L62.0 54.5" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M62.0 54.5L53.0 54.5" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M53.0 54.5L50.9 56.6" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M50.9 56.6L53.8 59.5" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M53.8 59.5L53.8 63.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M53.8 63.0L53.9 63.1" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M53.9 63.1L53.9 63.5" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M53.9 63.5L53.8 63.6" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M53.8 63.6L53.8 63.7" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M53.8 63.7L53.5 64.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M53.5 64.0L53.4 64.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M53.4 64.0L53.3 64.1" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M53.3 64.1L52.9 64.1" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M52.9 64.1L52.8 64.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M52.8 64.0L52.7 64.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M52.7 64.0L52.1 63.4" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M52.1 63.4L50.6 63.4" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<path d="M50.6 63.4L49.9 62.7" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>85V · 0.18 mm</title></path>
+<circle cx="49.9" cy="62.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="76.8" cy="58.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M76.8 58.7L77.4 58.1" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>AIO10 · 0.18 mm</title></path>
+<path d="M77.4 58.1L78.4 58.1" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>AIO10 · 0.18 mm</title></path>
+<path d="M78.4 58.1L87.3 49.2" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>AIO10 · 0.18 mm</title></path>
+<path d="M87.3 49.2L87.3 48.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>AIO10 · 0.18 mm</title></path>
+<circle cx="87.3" cy="48.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="71.0" cy="59.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M71.0 59.4L68.6 57.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>24V · 0.18 mm</title></path>
+<path d="M68.6 57.0L65.1 57.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>24V · 0.18 mm</title></path>
+<path d="M65.1 57.0L59.4 51.3" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>24V · 0.18 mm</title></path>
+<path d="M59.4 51.3L51.6 51.3" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>24V · 0.18 mm</title></path>
+<circle cx="51.6" cy="51.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="66.6" cy="64.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M66.6 64.2L75.5 64.2" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>AIO6 · 0.18 mm</title></path>
+<path d="M75.5 64.2L84.7 55.0" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>AIO6 · 0.18 mm</title></path>
+<path d="M84.7 55.0L84.7 52.7" stroke="#52bbf3" stroke-width="0.18" stroke-linecap="round"><title>AIO6 · 0.18 mm</title></path>
+<circle cx="84.7" cy="52.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="86.8" cy="56.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M86.8 56.0L86.8 60.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N68 · 0.2 mm</title></path>
+<circle cx="86.8" cy="60.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="129.5" cy="78.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M129.5 78.9L124.7 74.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N121 · 0.2 mm</title></path>
+<path d="M124.7 74.1L124.7 72.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N121 · 0.2 mm</title></path>
+<circle cx="124.7" cy="72.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="104.2" cy="46.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M104.2 46.4L104.2 49.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M104.2 49.1L103.8 49.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<circle cx="103.8" cy="49.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="49.7" cy="66.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M49.7 66.7L47.8 66.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N176 · 0.2 mm</title></path>
+<path d="M47.8 66.7L46.2 68.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N176 · 0.2 mm</title></path>
+<circle cx="46.2" cy="68.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="107.4" cy="57.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M107.4 57.4L104.7 57.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR_PRE · 0.2 mm</title></path>
+<path d="M104.7 57.4L103.2 55.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR_PRE · 0.2 mm</title></path>
+<path d="M103.2 55.9L103.2 53.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR_PRE · 0.2 mm</title></path>
+<path d="M103.2 53.8L106.5 50.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR_PRE · 0.2 mm</title></path>
+<path d="M106.5 50.5L110.6 50.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR_PRE · 0.2 mm</title></path>
+<circle cx="110.6" cy="50.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="107.9" cy="43.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M107.9 43.6L107.9 40.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N115 · 0.2 mm</title></path>
+<path d="M107.9 40.6L108.0 40.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N115 · 0.2 mm</title></path>
+<circle cx="108.0" cy="40.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="87.5" cy="54.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M87.5 54.7L86.9 55.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N69 · 0.2 mm</title></path>
+<path d="M86.9 55.3L86.6 55.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N69 · 0.2 mm</title></path>
+<path d="M86.6 55.3L84.0 57.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N69 · 0.2 mm</title></path>
+<path d="M84.0 57.9L84.0 60.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N69 · 0.2 mm</title></path>
+<circle cx="84.0" cy="60.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="42.4" cy="49.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M42.4 49.8L44.0 48.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N338 · 0.2 mm</title></path>
+<path d="M44.0 48.2L44.0 44.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N338 · 0.2 mm</title></path>
+<path d="M44.0 44.6L45.5 43.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N338 · 0.2 mm</title></path>
+<circle cx="45.5" cy="43.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="42.4" cy="53.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M42.4 53.9L44.2 52.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N211 · 0.2 mm</title></path>
+<circle cx="44.2" cy="52.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="94.0" cy="66.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M94.0 66.1L95.1 65.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N46 · 0.2 mm</title></path>
+<path d="M95.1 65.0L101.3 65.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N46 · 0.2 mm</title></path>
+<circle cx="101.3" cy="65.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="91.8" cy="64.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M91.8 64.5L96.0 60.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N37 · 0.2 mm</title></path>
+<circle cx="96.0" cy="60.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="104.9" cy="58.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M104.9 58.3L102.8 56.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>MISO_PRE · 0.2 mm</title></path>
+<path d="M102.8 56.2L102.8 53.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>MISO_PRE · 0.2 mm</title></path>
+<path d="M102.8 53.6L106.4 50.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>MISO_PRE · 0.2 mm</title></path>
+<path d="M106.4 50.0L110.2 50.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>MISO_PRE · 0.2 mm</title></path>
+<path d="M110.2 50.0L110.6 49.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>MISO_PRE · 0.2 mm</title></path>
+<circle cx="110.6" cy="49.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="128.6" cy="62.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M128.6 62.5L137.9 62.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N212 · 0.2 mm</title></path>
+<path d="M137.9 62.5L138.2 62.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N212 · 0.2 mm</title></path>
+<circle cx="138.2" cy="62.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="93.3" cy="65.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M93.3 65.3L98.1 60.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N36 · 0.2 mm</title></path>
+<circle cx="98.1" cy="60.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="93.9" cy="60.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M93.9 60.2L95.2 60.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N48 · 0.2 mm</title></path>
+<path d="M95.2 60.2L96.9 58.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N48 · 0.2 mm</title></path>
+<path d="M96.9 58.5L100.7 58.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N48 · 0.2 mm</title></path>
+<circle cx="100.7" cy="58.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="113.9" cy="67.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M113.9 67.2L116.8 64.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N174 · 0.2 mm</title></path>
+<path d="M116.8 64.3L116.8 58.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N174 · 0.2 mm</title></path>
+<circle cx="116.8" cy="58.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="88.7" cy="51.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M88.7 51.8L88.4 51.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N58 · 0.2 mm</title></path>
+<path d="M88.4 51.8L85.4 54.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N58 · 0.2 mm</title></path>
+<circle cx="85.4" cy="54.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="117.9" cy="67.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M117.9 67.2L121.9 63.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N182 · 0.2 mm</title></path>
+<path d="M121.9 63.2L121.9 58.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N182 · 0.2 mm</title></path>
+<circle cx="121.9" cy="58.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="60.0" cy="49.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M60.0 49.1L59.1 50.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>53 · 0.2 mm</title></path>
+<path d="M59.1 50.0L59.1 50.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>53 · 0.2 mm</title></path>
+<circle cx="59.1" cy="50.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="66.8" cy="46.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M66.8 46.0L61.3 40.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM2B · 0.2 mm</title></path>
+<circle cx="61.3" cy="40.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="66.7" cy="57.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M66.7 57.7L69.1 60.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M69.1 60.1L71.2 60.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M71.2 60.1L71.7 59.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M71.7 59.6L71.7 58.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M71.7 58.3L71.3 57.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M71.3 57.9L71.3 56.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M71.3 56.1L71.5 55.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M71.5 55.9L78.4 55.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M78.4 55.9L79.0 56.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<circle cx="79.0" cy="56.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="33.8" cy="38.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M33.8 38.7L38.4 43.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N22 · 0.2 mm</title></path>
+<path d="M38.4 43.3L38.4 43.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N22 · 0.2 mm</title></path>
+<path d="M38.4 43.9L34.6 47.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N22 · 0.2 mm</title></path>
+<path d="M34.6 47.7L34.1 47.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N22 · 0.2 mm</title></path>
+<circle cx="34.1" cy="47.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="37.3" cy="57.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M37.3 57.7L41.6 57.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N339 · 0.2 mm</title></path>
+<path d="M41.6 57.7L46.3 53.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N339 · 0.2 mm</title></path>
+<circle cx="46.3" cy="53.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="47.9" cy="52.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M47.9 52.4L47.9 51.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N339 · 0.2 mm</title></path>
+<path d="M47.9 51.0L46.7 49.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N339 · 0.2 mm</title></path>
+<circle cx="46.7" cy="49.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="91.9" cy="51.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M91.9 51.2L88.0 47.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N57 · 0.2 mm</title></path>
+<path d="M88.0 47.3L87.1 47.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N57 · 0.2 mm</title></path>
+<path d="M87.1 47.3L79.9 54.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N57 · 0.2 mm</title></path>
+<path d="M79.9 54.5L79.9 54.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N57 · 0.2 mm</title></path>
+<circle cx="79.9" cy="54.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="113.7" cy="43.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M113.7 43.5L114.8 44.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N114 · 0.2 mm</title></path>
+<path d="M114.8 44.6L115.6 44.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N114 · 0.2 mm</title></path>
+<path d="M115.6 44.6L117.7 46.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N114 · 0.2 mm</title></path>
+<path d="M117.7 46.7L117.7 50.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N114 · 0.2 mm</title></path>
+<circle cx="117.7" cy="50.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="111.9" cy="67.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M111.9 67.9L113.5 66.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N179 · 0.2 mm</title></path>
+<path d="M113.5 66.3L114.2 66.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N179 · 0.2 mm</title></path>
+<path d="M114.2 66.3L116.1 64.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N179 · 0.2 mm</title></path>
+<path d="M116.1 64.4L116.1 60.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N179 · 0.2 mm</title></path>
+<circle cx="116.1" cy="60.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M85.5 74.0L89.7 69.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N41 · 0.2 mm</title></path>
+<path d="M89.7 69.8L96.5 69.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N41 · 0.2 mm</title></path>
+<circle cx="96.5" cy="69.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="81.5" cy="47.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M81.5 47.1L80.0 47.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>50 · 0.2 mm</title></path>
+<circle cx="80.0" cy="47.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M108.5 84.0L113.2 79.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N118 · 0.2 mm</title></path>
+<path d="M113.2 79.3L122.2 79.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N118 · 0.2 mm</title></path>
+<circle cx="122.2" cy="79.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="91.3" cy="56.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M91.3 56.0L90.4 56.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N65 · 0.2 mm</title></path>
+<path d="M90.4 56.0L87.5 58.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N65 · 0.2 mm</title></path>
+<path d="M87.5 58.9L87.5 60.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N65 · 0.2 mm</title></path>
+<path d="M87.5 60.7L85.6 62.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N65 · 0.2 mm</title></path>
+<path d="M85.6 62.6L83.7 62.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N65 · 0.2 mm</title></path>
+<circle cx="83.7" cy="62.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="91.3" cy="54.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M91.3 54.7L88.4 54.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N66 · 0.2 mm</title></path>
+<path d="M88.4 54.7L87.7 54.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N66 · 0.2 mm</title></path>
+<path d="M87.7 54.0L87.3 54.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N66 · 0.2 mm</title></path>
+<path d="M87.3 54.0L82.3 59.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N66 · 0.2 mm</title></path>
+<path d="M82.3 59.0L82.3 60.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N66 · 0.2 mm</title></path>
+<circle cx="82.3" cy="60.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="106.8" cy="45.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M106.8 45.6L104.0 42.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N109 · 0.2 mm</title></path>
+<path d="M104.0 42.8L103.4 42.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N109 · 0.2 mm</title></path>
+<path d="M103.4 42.8L99.8 46.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N109 · 0.2 mm</title></path>
+<path d="M99.8 46.4L99.8 49.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N109 · 0.2 mm</title></path>
+<path d="M99.8 49.1L102.4 51.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N109 · 0.2 mm</title></path>
+<path d="M102.4 51.7L102.4 58.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N109 · 0.2 mm</title></path>
+<path d="M102.4 58.4L105.6 61.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N109 · 0.2 mm</title></path>
+<circle cx="105.6" cy="61.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="104.3" cy="59.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M104.3 59.0L111.1 59.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>ENA · 0.2 mm</title></path>
+<path d="M111.1 59.0L113.2 56.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>ENA · 0.2 mm</title></path>
+<path d="M113.2 56.9L113.8 56.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>ENA · 0.2 mm</title></path>
+<path d="M113.8 56.9L115.4 58.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>ENA · 0.2 mm</title></path>
+<path d="M115.4 58.5L115.4 61.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>ENA · 0.2 mm</title></path>
+<circle cx="115.4" cy="61.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="63.2" cy="59.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M63.2 59.9L64.1 59.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N666 · 0.2 mm</title></path>
+<circle cx="64.1" cy="59.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="66.3" cy="52.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M66.3 52.4L71.8 46.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N666 · 0.2 mm</title></path>
+<path d="M71.8 46.9L71.8 46.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N666 · 0.2 mm</title></path>
+<circle cx="71.8" cy="46.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="65.8" cy="38.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M65.8 38.6L75.1 38.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N167 · 0.2 mm</title></path>
+<circle cx="75.1" cy="38.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M18.8 84.0L18.8 69.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N512 · 0.2 mm</title></path>
+<path d="M18.8 69.2L19.5 68.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N512 · 0.2 mm</title></path>
+<circle cx="19.5" cy="68.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="122.8" cy="27.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M122.8 27.0L122.8 26.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N156 · 0.2 mm</title></path>
+<circle cx="61.8" cy="59.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M61.8 59.4L63.1 58.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>MA · 0.2 mm</title></path>
+<circle cx="63.1" cy="58.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="65.6" cy="55.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M65.6 55.6L70.8 50.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>MA · 0.2 mm</title></path>
+<path d="M70.8 50.4L70.8 49.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>MA · 0.2 mm</title></path>
+<circle cx="70.8" cy="49.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="89.0" cy="39.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M89.0 39.1L84.2 39.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>51 · 0.2 mm</title></path>
+<path d="M84.2 39.1L78.8 44.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>51 · 0.2 mm</title></path>
+<circle cx="78.8" cy="44.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M106.0 84.0L111.7 78.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N120 · 0.2 mm</title></path>
+<path d="M111.7 78.3L123.1 78.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N120 · 0.2 mm</title></path>
+<circle cx="123.1" cy="78.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M16.3 84.0L18.1 82.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N513 · 0.2 mm</title></path>
+<path d="M18.1 82.2L18.1 76.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N513 · 0.2 mm</title></path>
+<circle cx="18.1" cy="76.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="64.9" cy="38.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M64.9 38.4L58.8 32.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N167 · 0.2 mm</title></path>
+<path d="M58.8 32.3L58.8 26.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N167 · 0.2 mm</title></path>
+<circle cx="109.0" cy="75.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M109.0 75.9L109.0 67.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N130 · 0.2 mm</title></path>
+<path d="M109.0 67.3L107.7 66.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N130 · 0.2 mm</title></path>
+<circle cx="107.7" cy="66.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="46.8" cy="42.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M46.8 42.5L47.1 42.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>55 · 0.2 mm</title></path>
+<path d="M47.1 42.8L52.7 42.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>55 · 0.2 mm</title></path>
+<path d="M52.7 42.8L55.7 45.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>55 · 0.2 mm</title></path>
+<path d="M55.7 45.8L55.7 50.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>55 · 0.2 mm</title></path>
+<circle cx="55.7" cy="50.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="69.7" cy="41.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M69.7 41.4L67.5 43.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>54 · 0.2 mm</title></path>
+<path d="M67.5 43.6L67.5 47.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>54 · 0.2 mm</title></path>
+<path d="M67.5 47.3L61.9 52.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>54 · 0.2 mm</title></path>
+<circle cx="61.9" cy="52.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M98.5 84.0L91.7 77.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N70 · 0.2 mm</title></path>
+<path d="M91.7 77.2L91.7 72.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N70 · 0.2 mm</title></path>
+<path d="M91.7 72.3L89.9 70.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N70 · 0.2 mm</title></path>
+<circle cx="89.9" cy="70.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="119.5" cy="75.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M119.5 75.6L121.5 77.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N199 · 0.2 mm</title></path>
+<path d="M121.5 77.6L127.3 77.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N199 · 0.2 mm</title></path>
+<path d="M127.3 77.6L129.3 79.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N199 · 0.2 mm</title></path>
+<path d="M129.3 79.6L135.9 79.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N199 · 0.2 mm</title></path>
+<path d="M135.9 79.6L137.2 78.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N199 · 0.2 mm</title></path>
+<circle cx="137.2" cy="78.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M91.0 84.0L84.2 77.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N63 · 0.2 mm</title></path>
+<path d="M84.2 77.2L84.2 66.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N63 · 0.2 mm</title></path>
+<circle cx="84.2" cy="66.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="110.6" cy="61.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M110.6 61.9L111.2 62.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>PULSE_PRE · 0.2 mm</title></path>
+<path d="M111.2 62.5L111.2 68.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>PULSE_PRE · 0.2 mm</title></path>
+<path d="M111.2 68.1L111.7 68.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>PULSE_PRE · 0.2 mm</title></path>
+<path d="M111.7 68.6L113.8 68.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>PULSE_PRE · 0.2 mm</title></path>
+<path d="M113.8 68.6L115.9 66.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>PULSE_PRE · 0.2 mm</title></path>
+<path d="M115.9 66.5L116.3 66.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>PULSE_PRE · 0.2 mm</title></path>
+<path d="M116.3 66.5L117.7 67.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>PULSE_PRE · 0.2 mm</title></path>
+<path d="M117.7 67.9L118.6 67.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>PULSE_PRE · 0.2 mm</title></path>
+<path d="M118.6 67.9L127.5 59.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>PULSE_PRE · 0.2 mm</title></path>
+<path d="M127.5 59.0L130.7 59.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>PULSE_PRE · 0.2 mm</title></path>
+<circle cx="130.7" cy="59.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M98.0 74.0L98.3 74.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N209 · 0.2 mm</title></path>
+<path d="M98.3 74.0L100.9 76.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N209 · 0.2 mm</title></path>
+<path d="M100.9 76.6L114.9 76.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N209 · 0.2 mm</title></path>
+<path d="M114.9 76.6L119.1 72.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N209 · 0.2 mm</title></path>
+<circle cx="119.1" cy="72.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="79.8" cy="61.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M79.8 61.1L79.1 61.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M79.1 61.8L79.1 62.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M79.1 62.2L82.7 65.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M82.7 65.8L92.8 65.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M92.8 65.8L94.9 67.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<path d="M94.9 67.9L101.0 67.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TXD · 0.2 mm</title></path>
+<circle cx="101.0" cy="67.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="90.7" cy="48.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M90.7 48.5L89.8 48.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<path d="M89.8 48.5L86.5 45.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<path d="M86.5 45.2L73.4 45.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<path d="M73.4 45.2L72.7 44.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<path d="M72.7 44.5L71.2 44.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<path d="M71.2 44.5L66.2 49.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<circle cx="66.2" cy="49.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="86.1" cy="43.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M86.1 43.8L83.4 41.1" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="83.4" cy="41.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="85.8" cy="30.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M85.8 30.1L84.8 29.1" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M84.8 29.1L84.8 26.2" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M84.8 26.2L85.6 25.4" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="85.6" cy="25.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="82.1" cy="38.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M82.1 38.9L87.0 34.0" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="87.0" cy="34.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="58.4" cy="33.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M58.4 33.6L55.3 30.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M55.3 30.5L55.3 25.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="55.3" cy="25.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="122.5" cy="29.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M122.5 29.9L122.5 32.2" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="122.5" cy="32.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="125.7" cy="58.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M125.7 58.1L133.2 58.1" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M133.2 58.1L133.7 58.6" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="133.7" cy="58.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="50.8" cy="42.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M50.8 42.0L58.3 34.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="58.3" cy="34.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M121.1 84.0L118.3 84.0" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M118.3 84.0L117.0 85.3" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M117.0 85.3L104.8 85.3" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M104.8 85.3L103.5 84.0" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M71.1 67.5L71.1 66.3" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M71.1 66.3L70.6 65.8" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="70.6" cy="65.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M78.0 74.0L78.0 67.7" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M78.0 67.7L77.9 67.6" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M77.9 67.6L77.8 67.6" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="67.3" cy="65.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M67.3 65.9L67.3 66.9" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M67.3 66.9L67.4 67.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M67.4 67.0L67.4 67.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M67.4 67.5L66.1 68.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M66.1 68.8L59.7 68.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M59.7 68.8L58.6 67.7" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M58.6 67.7L58.6 67.1" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M58.6 67.1L59.0 66.7" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M59.0 66.7L61.9 66.7" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M61.9 66.7L62.0 66.6" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M62.0 66.6L62.4 67.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<path d="M62.4 67.0L62.5 67.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>DA_A · 0.25 mm</title></path>
+<circle cx="51.0" cy="12.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M51.0 12.1L52.2 10.9" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M52.2 10.9L54.3 10.9" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M54.3 10.9L55.3 9.9" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="44.7" cy="16.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M44.7 16.1L42.0 13.4" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<circle cx="42.0" cy="13.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="43.3" cy="33.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M43.3 33.4L43.3 35.4" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<circle cx="43.3" cy="35.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M88.8 40.3L89.7 39.4" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M89.7 39.4L89.7 38.8" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M89.7 38.8L89.3 38.4" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M89.3 38.4L83.6 38.4" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M83.6 38.4L82.2 39.8" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M82.2 39.8L61.0 39.8" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M61.0 39.8L60.6 40.2" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M60.6 40.2L60.6 44.1" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M60.6 44.1L62.1 45.6" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M62.1 45.6L62.1 45.7" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M62.1 45.7L61.9 45.9" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<circle cx="102.0" cy="66.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M102.0 66.5L102.0 58.5" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M102.0 58.5L101.5 58.0" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M101.5 58.0L101.5 53.9" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M101.5 53.9L101.4 53.8" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M101.4 53.8L101.4 53.7" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<path d="M101.4 53.7L101.2 53.5" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+5V · 0.25 mm</title></path>
+<circle cx="27.7" cy="63.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M27.7 63.8L20.4 56.5" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+24V · 0.25 mm</title></path>
+<path d="M20.4 56.5L20.4 54.8" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+24V · 0.25 mm</title></path>
+<circle cx="20.4" cy="54.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M68.2 25.9L68.2 33.8" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<path d="M68.2 33.8L72.3 37.9" stroke="#ad96fa" stroke-width="0.25" stroke-linecap="round"><title>+3.3V · 0.25 mm</title></path>
+<circle cx="72.3" cy="37.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="106.4" cy="46.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M106.4 46.4L107.0 46.4" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO10 · 0.25 mm</title></path>
+<path d="M107.0 46.4L107.5 45.9" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO10 · 0.25 mm</title></path>
+<path d="M107.5 45.9L107.5 45.3" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO10 · 0.25 mm</title></path>
+<path d="M107.5 45.3L95.5 33.3" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO10 · 0.25 mm</title></path>
+<path d="M95.5 33.3L85.5 33.3" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO10 · 0.25 mm</title></path>
+<path d="M85.5 33.3L80.0 38.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO10 · 0.25 mm</title></path>
+<circle cx="80.0" cy="38.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="84.1" cy="43.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M84.1 43.6L85.0 44.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO10 · 0.25 mm</title></path>
+<circle cx="85.0" cy="44.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="91.0" cy="51.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M91.0 51.3L91.6 51.9" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO12 · 0.25 mm</title></path>
+<path d="M91.6 51.9L92.2 51.9" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO12 · 0.25 mm</title></path>
+<path d="M92.2 51.9L92.6 51.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO12 · 0.25 mm</title></path>
+<path d="M92.6 51.5L92.6 49.3" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO12 · 0.25 mm</title></path>
+<path d="M92.6 49.3L85.1 41.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO12 · 0.25 mm</title></path>
+<circle cx="85.1" cy="41.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="81.0" cy="41.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M81.0 41.2L79.0 41.2" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO12 · 0.25 mm</title></path>
+<circle cx="79.0" cy="41.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="79.1" cy="38.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M79.1 38.7L85.0 32.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO12 · 0.25 mm</title></path>
+<path d="M85.0 32.8L96.1 32.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO12 · 0.25 mm</title></path>
+<path d="M96.1 32.8L109.9 46.6" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO12 · 0.25 mm</title></path>
+<path d="M109.9 46.6L110.5 46.6" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO12 · 0.25 mm</title></path>
+<circle cx="110.5" cy="46.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="74.6" cy="47.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M74.6 47.8L73.2 46.4" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M73.2 46.4L73.2 45.9" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<circle cx="73.2" cy="45.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="73.7" cy="44.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M73.7 44.5L70.3 41.1" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M70.3 41.1L70.3 41.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M70.3 41.0L70.0 40.7" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M70.0 40.7L62.4 40.7" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<circle cx="62.4" cy="40.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="47.1" cy="39.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M47.1 39.8L47.1 41.2" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M47.1 41.2L46.1 42.2" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M46.1 42.2L46.1 42.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M46.1 42.8L46.6 43.3" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M46.6 43.3L51.6 43.3" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<path d="M51.6 43.3L51.8 43.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>CBD_B · 0.25 mm</title></path>
+<circle cx="45.0" cy="15.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M45.0 15.2L42.4 12.6" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N70 · 0.25 mm</title></path>
+<circle cx="42.4" cy="12.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="39.1" cy="33.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M39.1 33.4L40.8 35.1" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N70 · 0.25 mm</title></path>
+<path d="M40.8 35.1L40.8 43.0" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N70 · 0.25 mm</title></path>
+<circle cx="40.8" cy="43.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="42.8" cy="45.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M42.8 45.0L41.4 46.4" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N70 · 0.25 mm</title></path>
+<path d="M41.4 46.4L41.4 46.9" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>$2N70 · 0.25 mm</title></path>
+<circle cx="41.4" cy="46.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="109.2" cy="49.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M109.2 49.3L109.9 49.3" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<path d="M109.9 49.3L110.3 48.9" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<path d="M110.3 48.9L112.0 48.9" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<circle cx="112.0" cy="48.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="115.8" cy="50.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M115.8 50.4L117.0 50.4" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<path d="M117.0 50.4L117.4 50.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<path d="M117.4 50.8L118.0 50.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<path d="M118.0 50.8L118.4 50.4" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<path d="M118.4 50.4L118.4 46.8" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<path d="M118.4 46.8L103.9 32.3" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<path d="M103.9 32.3L84.5 32.3" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<path d="M84.5 32.3L78.3 38.5" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<path d="M78.3 38.5L78.3 39.1" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<circle cx="78.3" cy="39.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="81.7" cy="46.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M81.7 46.0L83.9 48.2" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<path d="M83.9 48.2L83.9 49.6" stroke="#52bbf3" stroke-width="0.25" stroke-linecap="round"><title>AIO6 · 0.25 mm</title></path>
+<circle cx="83.9" cy="49.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M36.0 64.4L36.0 73.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N739 · 0.2 mm</title></path>
+<path d="M36.0 73.2L38.3 75.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N739 · 0.2 mm</title></path>
+<circle cx="38.3" cy="75.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M110.3 74.0L114.6 69.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N182 · 0.2 mm</title></path>
+<circle cx="114.6" cy="69.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="122.1" cy="67.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M122.1 67.8L122.1 65.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N182 · 0.2 mm</title></path>
+<circle cx="122.1" cy="65.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M15.8 49.5L15.0 50.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M15.0 50.3L12.9 50.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M12.9 50.3L10.5 47.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M10.5 47.9L8.5 47.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M8.5 47.9L8.4 48.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M8.4 48.0L8.4 50.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M8.4 50.0L11.1 52.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M11.1 52.7L19.7 52.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<circle cx="19.7" cy="52.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="22.8" cy="55.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M22.8 55.8L23.4 55.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M23.4 55.8L25.6 58.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M25.6 58.0L28.1 58.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M28.1 58.0L29.1 57.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M29.1 57.0L29.1 53.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M29.1 53.2L30.7 51.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<path d="M30.7 51.6L30.7 51.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N304 · 0.2 mm</title></path>
+<circle cx="123.3" cy="51.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M123.3 51.0L112.8 40.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR_PRE · 0.2 mm</title></path>
+<path d="M112.8 40.5L112.8 40.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR_PRE · 0.2 mm</title></path>
+<circle cx="112.8" cy="40.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="110.8" cy="40.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M110.8 40.2L110.8 46.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR_PRE · 0.2 mm</title></path>
+<path d="M110.8 46.0L111.2 46.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR_PRE · 0.2 mm</title></path>
+<path d="M111.2 46.4L111.2 48.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR_PRE · 0.2 mm</title></path>
+<circle cx="111.2" cy="48.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="111.6" cy="49.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M111.6 49.7L110.8 50.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR_PRE · 0.2 mm</title></path>
+<path d="M110.8 50.5L110.6 50.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR_PRE · 0.2 mm</title></path>
+<path d="M88.8 26.0L88.8 23.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N157 · 0.2 mm</title></path>
+<path d="M88.8 23.5L89.3 23.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N157 · 0.2 mm</title></path>
+<path d="M89.3 23.0L96.1 23.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N157 · 0.2 mm</title></path>
+<circle cx="96.1" cy="23.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="98.5" cy="25.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M98.5 25.4L98.8 25.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N157 · 0.2 mm</title></path>
+<path d="M98.8 25.7L113.0 25.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N157 · 0.2 mm</title></path>
+<path d="M113.0 25.7L113.5 25.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N157 · 0.2 mm</title></path>
+<path d="M113.5 25.2L113.5 24.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N157 · 0.2 mm</title></path>
+<circle cx="113.5" cy="24.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="106.4" cy="73.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M106.4 73.3L106.6 73.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N116 · 0.2 mm</title></path>
+<path d="M106.6 73.5L106.6 75.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N116 · 0.2 mm</title></path>
+<circle cx="106.6" cy="75.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="29.9" cy="34.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M29.9 34.0L33.9 38.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>55 · 0.2 mm</title></path>
+<path d="M33.9 38.0L35.4 38.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>55 · 0.2 mm</title></path>
+<path d="M35.4 38.0L40.0 42.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>55 · 0.2 mm</title></path>
+<circle cx="40.0" cy="42.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="54.2" cy="39.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M54.2 39.7L51.2 42.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>55 · 0.2 mm</title></path>
+<path d="M51.2 42.7L47.1 42.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>55 · 0.2 mm</title></path>
+<path d="M47.1 42.7L46.9 42.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>55 · 0.2 mm</title></path>
+<path d="M46.9 42.5L46.8 42.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>55 · 0.2 mm</title></path>
+<circle cx="22.4" cy="69.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M22.4 69.2L21.1 69.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N514 · 0.2 mm</title></path>
+<path d="M21.1 69.2L19.7 67.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N514 · 0.2 mm</title></path>
+<path d="M19.7 67.8L19.3 67.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N514 · 0.2 mm</title></path>
+<path d="M19.3 67.8L13.8 73.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N514 · 0.2 mm</title></path>
+<path d="M13.8 73.3L13.8 84.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N514 · 0.2 mm</title></path>
+<circle cx="124.1" cy="52.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M124.1 52.7L124.1 50.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N189 · 0.2 mm</title></path>
+<path d="M124.1 50.6L112.2 38.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N189 · 0.2 mm</title></path>
+<path d="M112.2 38.7L111.3 38.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N189 · 0.2 mm</title></path>
+<circle cx="111.3" cy="38.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="89.2" cy="71.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M89.2 71.9L89.2 77.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N67 · 0.2 mm</title></path>
+<path d="M89.2 77.2L96.0 84.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N67 · 0.2 mm</title></path>
+<path d="M27.3 22.5L27.3 25.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N41 · 0.2 mm</title></path>
+<circle cx="27.3" cy="25.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="26.4" cy="31.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M26.4 31.5L27.7 32.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N41 · 0.2 mm</title></path>
+<path d="M27.7 32.8L27.7 40.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N41 · 0.2 mm</title></path>
+<circle cx="27.7" cy="40.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="23.2" cy="66.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M23.2 66.0L21.8 67.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N515 · 0.2 mm</title></path>
+<path d="M21.8 67.4L19.1 67.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N515 · 0.2 mm</title></path>
+<path d="M19.1 67.4L11.3 75.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N515 · 0.2 mm</title></path>
+<path d="M11.3 75.2L11.3 84.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N515 · 0.2 mm</title></path>
+<circle cx="104.2" cy="63.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M104.2 63.5L104.2 75.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N118 · 0.2 mm</title></path>
+<circle cx="104.2" cy="75.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="129.6" cy="75.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M129.6 75.9L123.5 69.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N209 · 0.2 mm</title></path>
+<circle cx="123.5" cy="69.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M69.7 84.0L60.9 75.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N176 · 0.2 mm</title></path>
+<path d="M60.9 75.2L56.8 75.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N176 · 0.2 mm</title></path>
+<path d="M56.8 75.2L56.6 75.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N176 · 0.2 mm</title></path>
+<path d="M56.6 75.0L56.6 73.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N176 · 0.2 mm</title></path>
+<path d="M56.6 73.0L50.4 66.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N176 · 0.2 mm</title></path>
+<path d="M50.4 66.8L49.9 66.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N176 · 0.2 mm</title></path>
+<path d="M49.9 66.8L49.8 66.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N176 · 0.2 mm</title></path>
+<path d="M49.8 66.7L49.7 66.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N176 · 0.2 mm</title></path>
+<circle cx="122.2" cy="53.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M122.2 53.0L126.8 57.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<path d="M126.8 57.6L133.6 57.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<path d="M133.6 57.6L134.4 58.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<path d="M134.4 58.4L134.4 58.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<path d="M134.4 58.8L131.4 61.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<path d="M131.4 61.8L128.4 61.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<path d="M128.4 61.8L127.9 62.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<path d="M127.9 62.3L127.9 64.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<path d="M127.9 64.0L137.9 74.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<path d="M137.9 74.0L137.9 78.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<path d="M137.9 78.5L136.4 80.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<path d="M136.4 80.0L128.8 80.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<path d="M128.8 80.0L128.1 79.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N119 · 0.2 mm</title></path>
+<circle cx="128.1" cy="79.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="48.3" cy="64.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M48.3 64.6L49.7 66.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TCK_RET · 0.2 mm</title></path>
+<path d="M49.7 66.0L50.5 66.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TCK_RET · 0.2 mm</title></path>
+<path d="M50.5 66.0L56.6 72.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TCK_RET · 0.2 mm</title></path>
+<circle cx="56.6" cy="72.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="134.8" cy="76.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M134.8 76.6L127.2 69.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CLK- · 0.2 mm</title></path>
+<path d="M127.2 69.0L127.2 66.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CLK- · 0.2 mm</title></path>
+<circle cx="127.2" cy="66.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="81.0" cy="49.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M81.0 49.0L78.3 46.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<circle cx="78.3" cy="46.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="78.1" cy="43.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M78.1 43.9L78.5 43.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<path d="M78.5 43.9L80.0 42.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<circle cx="80.0" cy="42.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="81.0" cy="43.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M81.0 43.2L83.5 43.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<path d="M83.5 43.2L84.0 42.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<circle cx="84.0" cy="42.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="86.7" cy="42.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M86.7 42.4L86.7 42.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<path d="M86.7 42.8L93.2 49.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<path d="M93.2 49.3L93.2 60.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<path d="M93.2 60.4L89.1 64.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<path d="M89.1 64.5L84.5 64.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<circle cx="84.5" cy="64.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="79.2" cy="72.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M79.2 72.6L79.2 75.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<path d="M79.2 75.0L79.0 75.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<path d="M79.0 75.2L64.1 75.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<path d="M64.1 75.2L62.9 74.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM3A · 0.2 mm</title></path>
+<path d="M38.5 84.0L30.7 76.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N211 · 0.2 mm</title></path>
+<path d="M30.7 76.2L30.7 57.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N211 · 0.2 mm</title></path>
+<path d="M30.7 57.9L31.6 57.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N211 · 0.2 mm</title></path>
+<path d="M31.6 57.0L31.7 57.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N211 · 0.2 mm</title></path>
+<circle cx="102.1" cy="48.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M102.1 48.3L103.3 47.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<circle cx="103.3" cy="47.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="102.6" cy="41.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M102.6 41.4L101.5 40.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<circle cx="101.5" cy="40.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="122.0" cy="38.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M122.0 38.0L129.5 45.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M129.5 45.5L130.8 45.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<circle cx="130.8" cy="45.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="48.3" cy="62.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M48.3 62.6L58.2 72.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>TDO · 0.2 mm</title></path>
+<circle cx="58.2" cy="72.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="135.5" cy="78.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M135.5 78.2L124.9 67.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N212 · 0.2 mm</title></path>
+<path d="M124.9 67.6L124.9 67.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N212 · 0.2 mm</title></path>
+<path d="M124.9 67.2L124.8 67.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N212 · 0.2 mm</title></path>
+<path d="M124.8 67.1L124.8 67.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N212 · 0.2 mm</title></path>
+<circle cx="124.8" cy="69.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M124.8 69.5L124.1 68.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M124.1 68.8L124.1 63.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M124.1 63.3L125.5 61.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<circle cx="125.5" cy="61.9" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="123.2" cy="59.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M123.2 59.6L122.6 59.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M122.6 59.0L122.6 54.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M122.6 54.3L121.5 53.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M121.5 53.2L121.5 52.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M121.5 52.8L122.0 52.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M122.0 52.3L122.8 52.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M122.8 52.3L123.9 53.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M123.9 53.4L124.3 53.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M124.3 53.4L124.8 52.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M124.8 52.9L124.8 50.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M124.8 50.4L113.9 39.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<circle cx="113.9" cy="39.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="108.7" cy="39.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M108.7 39.5L108.4 39.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M108.4 39.8L107.5 39.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<path d="M107.5 39.8L106.6 40.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$3N190 · 0.2 mm</title></path>
+<circle cx="106.6" cy="40.7" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="30.7" cy="55.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M30.7 55.0L30.7 57.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N212 · 0.2 mm</title></path>
+<path d="M30.7 57.3L30.3 57.7" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N212 · 0.2 mm</title></path>
+<path d="M30.3 57.7L30.3 78.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N212 · 0.2 mm</title></path>
+<path d="M30.3 78.3L36.0 84.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$1N212 · 0.2 mm</title></path>
+<circle cx="124.8" cy="37.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M124.8 37.0L109.2 37.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<path d="M109.2 37.0L104.0 31.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<path d="M104.0 31.8L84.4 31.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<path d="M84.4 31.8L77.4 38.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<path d="M77.4 38.8L77.4 39.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<circle cx="77.4" cy="39.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="77.4" cy="41.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M77.4 41.1L77.4 44.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<path d="M77.4 44.1L78.5 45.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>38 · 0.2 mm</title></path>
+<circle cx="59.3" cy="63.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M59.3 63.3L57.4 63.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M57.4 63.3L56.9 63.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M56.9 63.8L56.8 63.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M56.8 63.8L56.4 64.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M56.4 64.2L56.4 67.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M56.4 67.8L61.6 73.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M61.6 73.0L61.6 75.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M61.6 75.0L62.2 75.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M62.2 75.6L81.1 75.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M81.1 75.6L81.7 75.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M81.7 75.0L81.7 66.4" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M81.7 66.4L82.0 66.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<circle cx="82.0" cy="66.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="83.0" cy="65.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M83.0 65.1L84.2 65.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M84.2 65.1L84.3 65.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M84.3 65.2L92.5 65.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M92.5 65.2L97.9 59.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M97.9 59.8L98.3 59.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<path d="M98.3 59.8L99.0 60.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>CTS · 0.2 mm</title></path>
+<circle cx="99.0" cy="60.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="85.8" cy="31.1" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M85.8 31.1L117.7 31.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N156 · 0.2 mm</title></path>
+<path d="M117.7 31.1L122.8 26.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>$2N156 · 0.2 mm</title></path>
+<path d="M55.4 74.0L56.2 74.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M56.2 74.8L56.2 75.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M56.2 75.2L63.8 82.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M63.8 82.8L65.7 82.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M65.7 82.8L65.9 83.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M65.9 83.0L65.9 85.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M65.9 85.0L66.1 85.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M66.1 85.2L99.6 85.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M99.6 85.2L99.8 85.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M99.8 85.0L99.8 78.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M99.8 78.0L96.8 75.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M96.8 75.0L96.8 73.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M96.8 73.0L102.7 67.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<path d="M102.7 67.1L102.7 59.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<circle cx="102.7" cy="59.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="99.4" cy="57.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M99.4 57.8L99.4 53.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>EPWM4B · 0.2 mm</title></path>
+<circle cx="99.4" cy="53.2" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="56.3" cy="60.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M56.3 60.8L56.3 62.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<path d="M56.3 62.6L56.0 62.9" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<path d="M56.0 62.9L56.0 68.3" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<path d="M56.0 68.3L60.2 72.5" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<circle cx="60.2" cy="72.5" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="94.7" cy="75.4" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M94.7 75.4L94.3 75.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<path d="M94.3 75.0L94.3 73.0" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<path d="M94.3 73.0L97.5 69.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<path d="M97.5 69.8L99.1 69.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<circle cx="99.1" cy="69.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="100.9" cy="69.8" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M100.9 69.8L103.5 67.2" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<path d="M103.5 67.2L103.5 60.8" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<path d="M103.5 60.8L103.7 60.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<circle cx="103.7" cy="60.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<circle cx="106.0" cy="58.3" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M106.0 58.3L106.2 58.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<path d="M106.2 58.1L107.6 58.1" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<path d="M107.6 58.1L110.1 55.6" stroke="#52bbf3" stroke-width="0.2" stroke-linecap="round"><title>DIR · 0.2 mm</title></path>
+<circle cx="110.1" cy="55.6" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<path d="M104.2 84.7L104.2 83.5" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M104.2 83.5L110.6 77.1" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M110.6 77.1L115.4 77.1" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M115.4 77.1L119.8 72.7" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M119.8 72.7L119.8 69.1" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<path d="M119.8 69.1L119.7 69.0" stroke="#7fb0bb" stroke-width="0.25" stroke-linecap="round"><title>GND · 0.25 mm</title></path>
+<circle cx="119.7" cy="69.0" r=".26" fill="#101e28" stroke="#f0d687" stroke-width=".17"/>
+<rect x="15.460" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q2.1 $2N92</title></rect>
+<rect x="20.540" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q2.3 $2N97</title></rect>
+<rect x="18.000" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q2.2 +85V</title></rect>
+<rect x="31.460" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q3.1 $2N83</title></rect>
+<rect x="36.540" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q3.3 GND</title></rect>
+<rect x="34.000" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q3.2 $2N97</title></rect>
+<rect x="47.460" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q4.1 $2N91</title></rect>
+<rect x="52.540" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q4.3 $2N95</title></rect>
+<rect x="50.000" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q4.2 +85V</title></rect>
+<rect x="63.460" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q5.1 $2N84</title></rect>
+<rect x="68.540" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q5.3 GND</title></rect>
+<rect x="66.000" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q5.2 $2N95</title></rect>
+<rect x="79.460" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q6.1 $2N89</title></rect>
+<rect x="84.540" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q6.3 PM_B+</title></rect>
+<rect x="82.000" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q6.2 +85V</title></rect>
+<rect x="95.460" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q7.1 $2N81</title></rect>
+<rect x="100.540" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q7.3 GND</title></rect>
+<rect x="98.000" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q7.2 PM_B+</title></rect>
+<rect x="111.460" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q8.1 $2N90</title></rect>
+<rect x="116.540" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q8.3 $2N96</title></rect>
+<rect x="114.000" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q8.2 +85V</title></rect>
+<rect x="127.460" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q9.1 $2N82</title></rect>
+<rect x="132.540" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q9.3 GND</title></rect>
+<rect x="130.000" y="6.500" width="2.000" height="2.000" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>Q9.2 $2N96</title></rect>
+<rect x="4.821" y="19.471" width="1.958" height="1.958" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U5.1 +85V</title></rect>
+<rect x="9.021" y="19.471" width="1.958" height="1.958" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U5.2 -</title></rect>
+<rect x="13.221" y="19.471" width="1.958" height="1.958" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U5.3 +24V</title></rect>
+<rect x="4.821" y="24.971" width="1.958" height="1.958" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U5.4 GND</title></rect>
+<rect x="9.021" y="24.971" width="1.958" height="1.958" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U5.5 -</title></rect>
+<rect x="13.221" y="24.971" width="1.958" height="1.958" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U5.6 GND</title></rect>
+<rect x="71.650" y="23.000" width="2.500" height="2.500" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN5.1 PM_B-</title></rect>
+<rect x="75.850" y="23.000" width="2.500" height="2.500" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN5.2 PM_B+</title></rect>
+<rect x="71.650" y="28.500" width="2.500" height="2.500" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN5.3 $2N72</title></rect>
+<rect x="75.850" y="28.500" width="2.500" height="2.500" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN5.4 $2N97</title></rect>
+<rect x="25.660" y="28.200" width="1.600" height="1.600" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>C25.1 +85V</title></rect>
+<rect x="30.740" y="28.200" width="1.600" height="1.600" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>C25.2 GND</title></rect>
+<rect x="91.660" y="28.200" width="1.600" height="1.600" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>C29.1 +85V</title></rect>
+<rect x="96.740" y="28.200" width="1.600" height="1.600" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>C29.2 GND</title></rect>
+<rect x="20.988" y="33.238" width="1.524" height="1.524" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>C26.2 GND</title></rect>
+<rect x="13.488" y="33.238" width="1.524" height="1.524" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>C26.1 +85V</title></rect>
+<rect x="3.660" y="36.200" width="1.600" height="1.600" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>C24.1 +24V</title></rect>
+<rect x="8.740" y="36.200" width="1.600" height="1.600" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>C24.2 GND</title></rect>
+<rect x="17.900" y="83.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN2.1 $1N512</title></rect>
+<rect x="15.400" y="83.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN2.2 $1N513</title></rect>
+<rect x="12.900" y="83.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN2.3 $1N514</title></rect>
+<rect x="10.400" y="83.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN2.4 $1N515</title></rect>
+<rect x="30.250" y="83.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN3.1 $1N739</title></rect>
+<rect x="27.750" y="83.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN3.2 GND</title></rect>
+<rect x="25.250" y="83.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN3.3 GND</title></rect>
+<rect x="22.750" y="83.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN3.4 $1N743</title></rect>
+<rect x="37.600" y="83.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN4.1 $1N211</title></rect>
+<rect x="35.100" y="83.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN4.2 $1N212</title></rect>
+<rect x="44.951" y="83.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN6.1 CBD_A</title></rect>
+<rect x="42.450" y="83.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN6.2 CBD_B</title></rect>
+<rect x="73.761" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN1.1 +3.3V</title></rect>
+<rect x="71.260" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN1.2 GND</title></rect>
+<rect x="68.761" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN1.3 $1N176</title></rect>
+<rect x="66.260" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN1.4 TDO</title></rect>
+<rect x="63.761" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN1.5 $1N177</title></rect>
+<rect x="61.260" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN1.6 $1N178</title></rect>
+<rect x="58.761" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN1.7 $1N182</title></rect>
+<rect x="56.260" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN1.8 TCK_RET</title></rect>
+<rect x="53.761" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN1.9 $1N183</title></rect>
+<rect x="51.260" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN1.10 $1N187</title></rect>
+<rect x="80.120" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN8.8 GND</title></rect>
+<rect x="82.621" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN8.7 GND</title></rect>
+<rect x="85.121" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN8.6 +5V</title></rect>
+<rect x="97.621" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN8.1 $3N70</title></rect>
+<rect x="95.120" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN8.2 $3N67</title></rect>
+<rect x="92.621" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN8.3 $3N64</title></rect>
+<rect x="90.120" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN8.4 $3N63</title></rect>
+<rect x="87.621" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN8.5 -</title></rect>
+<rect x="105.098" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN9.5 $3N120</title></rect>
+<rect x="107.597" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN9.4 $3N118</title></rect>
+<rect x="110.097" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN9.3 $3N116</title></rect>
+<rect x="112.597" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN9.2 $3N130</title></rect>
+<rect x="115.097" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN9.1 +5V</title></rect>
+<rect x="102.598" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN9.6 GND</title></rect>
+<rect x="122.702" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN10.5 $3N121</title></rect>
+<rect x="125.201" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN10.4 $3N119</title></rect>
+<rect x="127.702" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN10.3 $3N117</title></rect>
+<rect x="130.201" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN10.2 $3N131</title></rect>
+<rect x="132.702" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN10.1 +5V</title></rect>
+<rect x="120.202" y="83.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN10.6 GND</title></rect>
+<rect x="44.477" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN7.12 GND</title></rect>
+<rect x="46.977" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN7.11 +3.3V</title></rect>
+<rect x="49.477" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN7.10 +5V</title></rect>
+<rect x="51.977" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN7.9 200VDET</title></rect>
+<rect x="54.477" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN7.8 EPWM4B</title></rect>
+<rect x="56.977" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN7.7 EPWM4A</title></rect>
+<rect x="59.477" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN7.6 EPWM3B</title></rect>
+<rect x="71.977" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN7.1 EPWM1A</title></rect>
+<rect x="69.477" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN7.2 EPWM1B</title></rect>
+<rect x="66.977" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN7.3 EPWM2A</title></rect>
+<rect x="64.477" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN7.4 EPWM2B</title></rect>
+<rect x="61.977" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN7.5 EPWM3A</title></rect>
+<rect x="79.581" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN11.5 $3N40</title></rect>
+<rect x="82.081" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN11.4 $3N45</title></rect>
+<rect x="84.581" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN11.3 $3N41</title></rect>
+<rect x="87.081" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN11.2 $3N42</title></rect>
+<rect x="89.581" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN11.1 +5V</title></rect>
+<rect x="77.081" y="73.100" width="1.800" height="1.800" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN11.6 GND</title></rect>
+<rect x="102.108" y="73.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN12.1 $3N199</title></rect>
+<rect x="99.608" y="73.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN12.2 CLK-</title></rect>
+<rect x="97.108" y="73.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN12.3 $3N209</title></rect>
+<rect x="94.608" y="73.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN12.4 $3N212</title></rect>
+<rect x="114.458" y="73.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN13.1 $3N174</title></rect>
+<rect x="111.958" y="73.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN13.2 $3N179</title></rect>
+<rect x="109.458" y="73.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN13.3 $3N182</title></rect>
+<rect x="106.958" y="73.150" width="1.700" height="1.700" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>CN13.4 $3N183</title></rect>
+<rect x="19.917" y="21.149" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U6.2 $2N109</title></rect>
+<rect x="22.875" y="21.149" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U6.1 +15V</title></rect>
+<rect x="25.343" y="22.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R32.2 $2N113</title></rect>
+<rect x="26.850" y="22.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R32.1 $2N41</title></rect>
+<rect x="14.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R33.2 $2N92</title></rect>
+<rect x="16.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R33.1 $2N99</title></rect>
+<rect x="10.434" y="12.811" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R31.2 $2N93</title></rect>
+<rect x="12.434" y="12.811" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R31.1 $2N99</title></rect>
+<rect x="30.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R34.2 $2N83</title></rect>
+<rect x="32.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R34.1 $2N87</title></rect>
+<rect x="30.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R35.2 $2N8</title></rect>
+<rect x="32.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R35.1 $2N87</title></rect>
+<rect x="49.917" y="21.149" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U11.2 $2N108</title></rect>
+<rect x="52.875" y="21.149" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U11.1 +15V</title></rect>
+<rect x="56.843" y="25.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R41.2 $2N110</title></rect>
+<rect x="58.350" y="25.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R41.1 $2N167</title></rect>
+<rect x="46.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R42.2 $2N91</title></rect>
+<rect x="48.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R42.1 $2N100</title></rect>
+<rect x="46.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R40.2 $2N7</title></rect>
+<rect x="48.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R40.1 $2N100</title></rect>
+<rect x="62.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R43.2 $2N84</title></rect>
+<rect x="64.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R43.1 $2N86</title></rect>
+<rect x="62.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R44.2 $2N6</title></rect>
+<rect x="64.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R44.1 $2N86</title></rect>
+<rect x="82.417" y="21.149" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U16.2 $2N107</title></rect>
+<rect x="85.375" y="21.149" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U16.1 +15V</title></rect>
+<rect x="86.843" y="25.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R50.2 $2N111</title></rect>
+<rect x="88.350" y="25.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R50.1 $2N157</title></rect>
+<rect x="78.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R51.2 $2N89</title></rect>
+<rect x="80.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R51.1 $2N98</title></rect>
+<rect x="78.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R49.2 $2N5</title></rect>
+<rect x="80.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R49.1 $2N98</title></rect>
+<rect x="94.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R52.2 $2N81</title></rect>
+<rect x="96.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R52.1 $2N85</title></rect>
+<rect x="94.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R53.2 $2N4</title></rect>
+<rect x="96.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R53.1 $2N85</title></rect>
+<rect x="113.917" y="21.149" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U20.2 $2N106</title></rect>
+<rect x="116.875" y="21.149" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U20.1 +15V</title></rect>
+<rect x="120.843" y="25.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R57.2 $2N112</title></rect>
+<rect x="122.350" y="25.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R57.1 $2N156</title></rect>
+<rect x="110.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R58.2 $2N90</title></rect>
+<rect x="112.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R58.1 $2N101</title></rect>
+<rect x="110.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R56.2 $2N3</title></rect>
+<rect x="112.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R56.1 $2N101</title></rect>
+<rect x="126.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R59.2 $2N82</title></rect>
+<rect x="128.934" y="11.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R59.1 $2N88</title></rect>
+<rect x="126.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R60.2 $2N2</title></rect>
+<rect x="128.934" y="14.311" width="1.133" height="1.377" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R60.1 $2N88</title></rect>
+<rect x="8.700" y="48.200" width="1.600" height="1.600" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U27.2 +15V</title></rect>
+<rect x="3.700" y="48.200" width="1.600" height="1.600" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U27.1 $3N18</title></rect>
+<rect x="8.700" y="62.200" width="1.600" height="1.600" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U28.2 +5V</title></rect>
+<rect x="3.700" y="62.200" width="1.600" height="1.600" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>U28.1 $3N17</title></rect>
+<rect x="71.673" y="56.213" width="1.575" height="1.575" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>P1.1 +3.3V</title></rect>
+<rect x="74.213" y="56.213" width="1.575" height="1.575" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>P1.2 $1N668</title></rect>
+<rect x="76.778" y="56.238" width="1.524" height="1.524" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>P1.3 GND</title></rect>
+<rect x="12.917" y="43.649" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R61.2 $3N26</title></rect>
+<rect x="15.875" y="43.649" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R61.1 +24V</title></rect>
+<rect x="12.917" y="40.649" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R62.2 $3N26</title></rect>
+<rect x="15.875" y="40.649" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R62.1 +24V</title></rect>
+<rect x="13.917" y="61.149" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R63.2 $3N25</title></rect>
+<rect x="16.875" y="61.149" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R63.1 +15V</title></rect>
+<rect x="13.917" y="58.149" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R64.2 $3N25</title></rect>
+<rect x="16.875" y="58.149" width="1.208" height="1.701" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R64.1 +15V</title></rect>
+<rect x="51.343" y="17.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R1.2 +85V</title></rect>
+<rect x="52.850" y="17.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R1.1 $1N295</title></rect>
+<rect x="13.843" y="46.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R2.2 +24V</title></rect>
+<rect x="15.350" y="46.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R2.1 $1N305</title></rect>
+<rect x="13.843" y="49.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R3.2 $1N305</title></rect>
+<rect x="15.350" y="49.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R3.1 $1N304</title></rect>
+<rect x="51.343" y="15.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R5.2 $1N295</title></rect>
+<rect x="52.850" y="15.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R5.1 $1N296</title></rect>
+<rect x="41.343" y="41.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R6.2 $1N296</title></rect>
+<rect x="42.850" y="41.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R6.1 $1N299</title></rect>
+<rect x="30.343" y="50.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R7.2 $1N304</title></rect>
+<rect x="31.850" y="50.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R7.1 $1N302</title></rect>
+<rect x="37.843" y="50.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R8.2 $1N299</title></rect>
+<rect x="39.350" y="50.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R8.1 GND</title></rect>
+<rect x="34.343" y="51.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R9.2 $1N302</title></rect>
+<rect x="35.850" y="51.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R9.1 GND</title></rect>
+<rect x="17.343" y="47.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R65.2 GND</title></rect>
+<rect x="18.850" y="47.568" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R65.1 $3N14</title></rect>
+<rect x="14.843" y="64.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R66.2 GND</title></rect>
+<rect x="16.350" y="64.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R66.1 $3N13</title></rect>
+<rect x="17.343" y="50.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R70.2 $3N14</title></rect>
+<rect x="18.850" y="50.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R70.1 +15V</title></rect>
+<rect x="18.343" y="64.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R71.2 $3N13</title></rect>
+<rect x="19.850" y="64.068" width="0.806" height="0.864" fill="#fae2af" stroke="#523b28" stroke-width=".05"><title>R71.1 +5V</title></rect>
+<text x="22.00" y="22.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">U6</text>
+<text x="26.50" y="22.97" font-size="1.34" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R32</text>
+<text x="16.50" y="12.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R33</text>
+<text x="12.00" y="14.04" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R31</text>
+<text x="32.50" y="12.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R34</text>
+<text x="32.50" y="15.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R35</text>
+<text x="52.00" y="22.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">U11</text>
+<text x="58.00" y="26.47" font-size="1.34" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R41</text>
+<text x="48.50" y="12.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R42</text>
+<text x="48.50" y="15.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R40</text>
+<text x="64.50" y="12.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R43</text>
+<text x="64.50" y="15.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R44</text>
+<text x="84.50" y="22.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">U16</text>
+<text x="88.00" y="26.47" font-size="1.34" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R50</text>
+<text x="80.50" y="12.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R51</text>
+<text x="80.50" y="15.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R49</text>
+<text x="96.50" y="12.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R52</text>
+<text x="96.50" y="15.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R53</text>
+<text x="116.00" y="22.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">U20</text>
+<text x="122.00" y="26.47" font-size="1.34" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R57</text>
+<text x="112.50" y="12.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R58</text>
+<text x="112.50" y="15.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R56</text>
+<text x="128.50" y="12.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R59</text>
+<text x="128.50" y="15.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R60</text>
+<text x="15.00" y="45.04" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R61</text>
+<text x="15.00" y="42.04" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R62</text>
+<text x="16.00" y="62.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R63</text>
+<text x="16.00" y="59.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R64</text>
+<text x="52.50" y="18.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R1</text>
+<text x="15.00" y="47.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R2</text>
+<text x="15.00" y="50.04" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R3</text>
+<text x="52.50" y="16.04" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R5</text>
+<text x="42.50" y="42.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R6</text>
+<text x="31.50" y="51.54" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R7</text>
+<text x="39.00" y="51.04" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R8</text>
+<text x="35.50" y="52.04" font-size="1.55" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R9</text>
+<text x="18.50" y="48.47" font-size="1.34" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R65</text>
+<text x="16.00" y="64.97" font-size="1.34" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R66</text>
+<text x="18.50" y="50.97" font-size="1.34" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R70</text>
+<text x="19.50" y="64.97" font-size="1.34" fill="white" stroke="#0e1b2e" stroke-width=".32" paint-order="stroke">R71</text>
+<text x="75" y="93.4" fill="white" font-size="1.95">Đỏ +85 V  ·  Cam pha  ·  Xám GND  ·  Tím nguồn phụ  ·  Bản thử còn hở mạch</text></svg>
