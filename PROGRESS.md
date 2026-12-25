@@ -28,3 +28,7 @@ Tệp thử mới v2/DRIVER-V2-2-repair490.epro2 kế thừa padfix. Dời R16 t
 - 1–301 gồm 222 pad SMD, 18 pad xuyên, 31 track và 30 via. Danh sách 110 mạng hở khớp mô phỏng trước sửa. Sau sửa dự kiến còn 62 mạng hở, 85 kết nối thiếu. Xem v2/connections301.csv. Số đối tượng DRC không tương đương số kết nối thiếu.
 - 302–489 gồm 188 cặp pad và track Bottom trên 40 điện trở, 184 khoảng cách 0 mm. Sai lệch khi tái hiện tối đa 0,0003 mm. Mô hình đã sửa đạt ít nhất 0,2414 mm ở các cặp này. Xem v2/drc302-489.csv. 490 là U29/R16.
 - Dùng Python 3 và Shapely 2 từ gốc repo. Chạy python v2/repair490.py từ padfix đã lưu. v2/replay.py nhận 10 tệp báo cáo làm đối số, mô phỏng thay đổi trên dữ liệu routes2, không đọc kết quả DRC mới. Còn một khe mô hình U34.1/L1370 khoảng 0,1794 mm dưới ngưỡng dự án 0,18 mm. Cần kiểm riêng clearance cao áp và cặp chân MOSFET, dòng, GND và các mục tồn tại V2. Chưa sản xuất hay cấp điện.
+
+## Mốc 6 · V3 thử đi lại hai lớp
+
+Từ repair490, giữ R16 tại X36,8 mm và hướng Bottom 180°. Đưa 12 tụ quanh U1 xuống mặt dưới. Di chuyển R45, R46, C37 về gần U15. Bộ tìm đường tháo nhánh tranh chấp, tăng chi phí qua vị trí đó và đi lại. Chưa phát hành. Các tệp tạm từ bộ giải có thể còn giao đồng, phải lọc và kiểm tra trước khi xuất.
