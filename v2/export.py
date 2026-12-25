@@ -10,7 +10,7 @@ for t,k,d,i in pcb:
  if t=='COMPONENT':
   x,y=pos[attrs[k]['Designator']]
   delta[k]=(mil(x)-d['x'],mil(-y)-d['y'])
-  d.update(x=mil(x),y=mil(-y),layerId=2 if attrs[k]['Designator'] in bottom else 1);write(i,d)
+  d.update(x=mil(x),y=mil(-y),angle=180 if attrs[k]['Designator'] in bottom else 0,layerId=2 if attrs[k]['Designator'] in bottom else 1);write(i,d)
  if t=='POLY' and d['polyType']=='BOARD_OUTLINE':
   d.update(path=['R',0,0,mil(150),mil(90),0,0],width=mil(.1));write(i,d)
   outline=i
@@ -36,7 +36,7 @@ for j,(t,n,l,w,x,y,a,b) in enumerate(routes(num),10):
   d.update(centerX=mil(x),centerY=mil(-y),viaDiameter=mil(w),diameter=mil(w),holeDiameter=mil(.35),innerDiameter=mil(.35),viaInnerDiameter=mil(.35),viaType='NORMAL',startLayer=1,endLayer=2,topSolderExpansion=None,bottomSolderExpansion=None)
  else:d.update(layerId=l,startX=mil(x),startY=mil(-y),endX=mil(a),endY=mil(-b),width=mil(w))
  lines[outline]+='\n'+encode(h)+'||'+encode(d)+'|'
-out=f'v2/DRIVER-V2-{num}.epro2' 
+out=f'v2/DRIVER-V2-{num}-padfix.epro2' 
 with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as w:
  for f in z.namelist():w.writestr(f,'\n'.join(lines).encode() if f=='DRIVER.epru' else z.read(f))
 with zipfile.ZipFile(out) as w:

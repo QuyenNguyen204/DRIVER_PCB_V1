@@ -16,3 +16,7 @@ Chạy từ thư mục gốc bằng Python 3 với `python layout/build.py`. Sin
 ## Mốc 3 · V2 150 × 90 mm
 
 Đã lưu đủ 3 phương án được yêu cầu ở v2/. Đọc v2/README.md trước khi tiếp tục. V1 đã mở thành công theo ảnh người dùng. V2.2 là ứng viên để rà, còn 85 kết nối thiếu trên 62 mạng. Chưa xác nhận import LINE/VIA, mirror Bottom hay DRC. Rà trên EasyEDA trước khi quyết định vòng khác. Không xuất sản xuất.
+
+## Mốc 4 · V2.2 sửa hướng điện trở Bottom
+
+EasyEDA báo 99 lỗi từ 302 đến 400 trên 30 linh kiện. Mô hình cũ giả định phản chiếu theo X. Khi dùng X nguyên gốc cho góc 0°, 99 khoảng cách khớp báo cáo. Tệp v2/DRIVER-V2-2-padfix.epro2 chỉ xoay 40 điện trở Bottom 180° để khớp đường đã đi. Khoảng cách dự đoán của đúng 99 cặp đạt từ 0,3477 mm theo v2/drc302-400.csv. Đây là kiểm tra cục bộ với ngưỡng 0,152 mm. Cần chạy lại DRC EasyEDA, rà yêu cầu riêng cho cao áp và các mạng hở. Không dùng bản thử để sản xuất. v2/export.py xuất tên mới nhằm giữ các bản gốc.
