@@ -20,3 +20,11 @@ Chạy từ thư mục gốc bằng Python 3 với `python layout/build.py`. Sin
 ## Mốc 4 · V2.2 sửa hướng điện trở Bottom
 
 EasyEDA báo 99 lỗi từ 302 đến 400 trên 30 linh kiện. Mô hình cũ giả định phản chiếu theo X. Khi dùng X nguyên gốc cho góc 0°, 99 khoảng cách khớp báo cáo. Tệp v2/DRIVER-V2-2-padfix.epro2 chỉ xoay 40 điện trở Bottom 180° để khớp đường đã đi. Khoảng cách dự đoán của đúng 99 cặp đạt từ 0,3477 mm theo v2/drc302-400.csv. Đây là kiểm tra cục bộ với ngưỡng 0,152 mm. Cần chạy lại DRC EasyEDA, rà yêu cầu riêng cho cao áp và các mạng hở. Không dùng bản thử để sản xuất. v2/export.py xuất tên mới nhằm giữ các bản gốc.
+
+## Mốc 5 · Đối chiếu 490 lỗi EasyEDA của V2.2 gốc
+
+Tệp thử mới v2/DRIVER-V2-2-repair490.epro2 kế thừa padfix. Dời R16 từ X35,5 đến X36,8 mm, Y61 mm, dịch nhãn và chỉnh 5 đoạn nối trên Top để tăng khoảng cách với U29. Cần kiểm tra lại Device to Device trong EasyEDA.
+
+- 1–301 gồm 222 pad SMD, 18 pad xuyên, 31 track và 30 via. Danh sách 110 mạng hở khớp mô phỏng trước sửa. Sau sửa dự kiến còn 62 mạng hở, 85 kết nối thiếu. Xem v2/connections301.csv. Số đối tượng DRC không tương đương số kết nối thiếu.
+- 302–489 gồm 188 cặp pad và track Bottom trên 40 điện trở, 184 khoảng cách 0 mm. Sai lệch khi tái hiện tối đa 0,0003 mm. Mô hình đã sửa đạt ít nhất 0,2414 mm ở các cặp này. Xem v2/drc302-489.csv. 490 là U29/R16.
+- Dùng Python 3 và Shapely 2 từ gốc repo. Chạy python v2/repair490.py từ padfix đã lưu. v2/replay.py nhận 10 tệp báo cáo làm đối số, mô phỏng thay đổi trên dữ liệu routes2, không đọc kết quả DRC mới. Còn một khe mô hình U34.1/L1370 khoảng 0,1794 mm dưới ngưỡng dự án 0,18 mm. Cần kiểm riêng clearance cao áp và cặp chân MOSFET, dòng, GND và các mục tồn tại V2. Chưa sản xuất hay cấp điện.

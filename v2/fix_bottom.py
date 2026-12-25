@@ -50,8 +50,9 @@ for f in sys.argv[1:]:
    x=(d['x']+math.cos(math.radians(angle))*pad['centerX'])*mm;y=-d['y']*mm
    return max(0,line.distance(box(x-w,y-h,x+w,y+h))-rad)
   rows.append([int(id),r,num,p,n,e,g,round(gap(0),4),round(gap(d['angle']),4)])
-assert sorted(a[0] for a in rows)==list(range(302,401))
+last=max(a[0] for a in rows)
+assert last in (400,489) and sorted(a[0] for a in rows)==list(range(302,last+1))
 print(len(rows),len(set(a[1] for a in rows)),min(a[-1] for a in rows),max(abs(float(a[-3])-a[-2]) for a in rows))
-with open('v2/drc302-400.csv','w') as f:
+with open(f'v2/drc302-{last}.csv','w') as f:
  w=csv.writer(f,lineterminator='\n');w.writerow(['Error','Component','Pin','PadNet','TrackNet','TrackID','EasyEDA_mm','OriginalModel_mm','CorrectedModel_mm']);w.writerows(sorted(rows))
 assert all(abs(float(a[-3])-a[-2])<=.001 and a[-1]>=.152 for a in rows)
