@@ -44,3 +44,9 @@ Dùng v3/DRIVER-V3.epro2 và v3/README.md. Người dùng chọn giữ BOM, 2 l�
 ## Mốc 9 · V3.2 đổi tên theo chân tín hiệu
 
 Mở v3/named/DRIVER-V3.2.epro2. Tra 155 tên đã đổi ở v3/named/nets.csv, toàn bộ 213 mạng ở v3/named/connectivity.csv. Ưu tiên tên chân nhận, thêm mã linh kiện để phân biệt các kênh. Khi không rõ hướng, dùng chân có tên hoặc mã linh kiện và số chân. Tách riêng U1_VDD_P5, U1_VDD_P43 và U1_VDD_P59 như sơ đồ gốc. Đã cập nhật 144 thuộc tính NET trên dây schematic (ẩn chữ để tránh đè lên hình) và 22 nhãn cổng. Không thay đổi hình học đồng. Từ thư mục gốc chạy `PYTHONPATH=v3 python v3/named/rename.py` rồi `python v3/audit.py v3/named/DRIVER-V3.2.epro2 v3/named/nets.csv` với Shapely 2. Kiểm tra hình học không thấy hở, chập hoặc đồng rời. Cần kiểm tra đồng bộ schematic và DRC trong EasyEDA Pro. Vẫn giữ footprint Q2–Q9 với khe 0,54 mm so với yêu cầu 1,25 mm.
+
+## Mốc 10 · V3.3 đặt tên theo So_Do_Chan_MCU.xlsx
+
+Dùng v3/mcu/DRIVER-V3.3.epro2. Cột “Chức năng sử dụng” xác định tên theo số chân U1. Đổi 45 net phía U1 và thêm _CN7 cho 9 net riêng phía đầu nối. Giữ nguyên các đường nguồn và GND. Bảng pins.csv ghi cả hai chức năng Vreflo và Vssa của chân 17. Hai cặp chân 11/21 và 12/13 vẫn nối chung từng cặp như V3.2. Đổi ngược tên khôi phục chính xác nội dung DRIVER.epru của V3.2. Đã kiểm tra 213 net liên tục, không thấy chập hay đồng rời. Chưa chạy DRC EasyEDA hoặc kiểm tra đồng bộ trong ứng dụng. Giữ nguyên giới hạn cơ khí và điện áp đã ghi ở mốc 9.
+
+Tạo lại từ thư mục gốc với openpyxl và Shapely 2 bằng `python v3/mcu/update.py So_Do_Chan_MCU.xlsx` rồi `python v3/audit.py v3/mcu/DRIVER-V3.3.epro2 v3/mcu/nets.csv`.
