@@ -50,3 +50,7 @@ Mở v3/named/DRIVER-V3.2.epro2. Tra 155 tên đã đổi ở v3/named/nets.csv,
 Dùng v3/mcu/DRIVER-V3.3.epro2. Cột “Chức năng sử dụng” xác định tên theo số chân U1. Đổi 45 net phía U1 và thêm _CN7 cho 9 net riêng phía đầu nối. Giữ nguyên các đường nguồn và GND. Bảng pins.csv ghi cả hai chức năng Vreflo và Vssa của chân 17. Hai cặp chân 11/21 và 12/13 vẫn nối chung từng cặp như V3.2. Đổi ngược tên khôi phục chính xác nội dung DRIVER.epru của V3.2. Đã kiểm tra 213 net liên tục, không thấy chập hay đồng rời. Chưa chạy DRC EasyEDA hoặc kiểm tra đồng bộ trong ứng dụng. Giữ nguyên giới hạn cơ khí và điện áp đã ghi ở mốc 9.
 
 Tạo lại từ thư mục gốc với openpyxl và Shapely 2 bằng `python v3/mcu/update.py So_Do_Chan_MCU.xlsx` rồi `python v3/audit.py v3/mcu/DRIVER-V3.3.epro2 v3/mcu/nets.csv`.
+
+## Mốc 11 · Mục tiêu 15 A liên tục mỗi pha
+
+Xem v3/power/README.md và DRIVER-V3.4-TEST.epro2. Tăng đồng cục bộ chưa đạt yêu cầu. Chờ duyệt thay đổi BOM và footprint, đặc biệt cảm biến U10/U15, đầu nối U5/CN5 và pad Q2–Q9. Chưa được sản xuất.

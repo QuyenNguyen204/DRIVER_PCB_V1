@@ -44,7 +44,7 @@ for line in raw:
   parts[attrs[h['id']]['Designator']]=d
  else:objects.append((t,d))
 assert parts.keys()==refs.keys()
-def audit(fill,shrink=0):
+def geometry(fill,shrink=0):
  shapes=[];layers=[];names=[];ids=[]
  def add(g,l,n,r):
   assert g.is_valid
@@ -72,6 +72,10 @@ def audit(fill,shrink=0):
    a=d['path'][0].copy();a.remove('L');g=Polygon([(x*mm,-y*mm) for x,y in zip(a[::2],a[1::2])])
   else:continue
   add(g,3 if t=='VIA' else d['layerId'],d['netName'],t+str(i))
+ return shapes,layers,names,ids,count
+
+def audit(fill,shrink=0):
+ shapes,layers,names,ids,count=geometry(fill,shrink)
  parent=list(range(len(shapes)))
  def root(i):
   while parent[i]!=i:parent[i]=parent[parent[i]];i=parent[i]
@@ -95,7 +99,8 @@ def audit(fill,shrink=0):
    w=csv.writer(f,lineterminator='\n');w.writerow(['Net','Pads','Copper groups','References'])
    for n,v in sorted(groups.items()):w.writerow([n,sum(map(len,v.values())),len(v),' | '.join(' '.join(g) for g in v.values())])
  return not opened and not shorts and not detached and len(groups)==213
-widths=[d['width']*mm for t,d in objects if t=='LINE']
-print(kind, min(widths),max(widths))
-assert all(.127<=w<=2.54 for w in widths)
-assert all([audit(False),audit(True),audit(False,.025)])
+if __name__=='__main__':
+ widths=[d['width']*mm for t,d in objects if t=='LINE']
+ print(kind, min(widths),max(widths))
+ assert all(.127<=w<=2.54 for w in widths)
+ assert all([audit(False),audit(True),audit(False,.025)])
