@@ -6,6 +6,31 @@ import sys
 archive=zipfile.ZipFile(sys.argv[1] if len(sys.argv)>1 else 'v3/DRIVER-V3.1.epro2')
 assert archive.testzip() is None
 raw=archive.read('DRIVER.epru').decode().split('\n')
+report='v3/connectivity.csv'
+if len(sys.argv)>2:
+ from pathlib import Path
+ with open(sys.argv[2]) as f:
+  mapping={r['Original']:r['Net'] for r in csv.DictReader(f)}
+ report=Path(sys.argv[1]).with_name('connectivity.csv')
+ for pins in nets.values():
+  for pin,n in pins.items():pins[pin]=mapping.get(n,n)
+ def expected(line):
+  if not line.startswith(('{"type":"NET"','{"type":"PAD_NET"')):return line
+  a,b=line.split('||',1)
+  h=json.loads(a)
+  def encode(x):return json.dumps(x,ensure_ascii=False,separators=(',',':'))
+  if h['type']=='NET':
+   key,n=json.loads(h['id'])
+   if n in mapping:
+    h['id']=encode([key,mapping[n]])
+    return encode(h)+'||'+b
+  elif b.startswith('{'):
+   d=json.loads(b[:-1])
+   if d.get('padNet') in mapping:
+    d['padNet']=mapping[d['padNet']]
+    return a+'||'+encode(d)+'|'
+  return line
+ lines=list(map(expected,lines))
 for typ in ('PAD_NET','NET','PAD'):
  def records(src):return [line for line in src if line.startswith('{"type":"'+typ+'"')]
  assert records(lines)==records(raw)
@@ -66,7 +91,7 @@ def audit(fill,shrink=0):
  opened={n:list(v.values()) for n,v in groups.items() if len(v)>1}
  print('fills',fill,'pads',count,'nets',len(groups),'open',len(opened),str(opened)[:220],'shorts',len(shorts),shorts[:3],'detached',len(detached),detached[:8],'under 0.18',len(near),near[:4])
  if fill and not shrink:
-  with open('v3/connectivity.csv','w') as f:
+  with open(report,'w') as f:
    w=csv.writer(f,lineterminator='\n');w.writerow(['Net','Pads','Copper groups','References'])
    for n,v in sorted(groups.items()):w.writerow([n,sum(map(len,v.values())),len(v),' | '.join(' '.join(g) for g in v.values())])
  return not opened and not shorts and not detached and len(groups)==213

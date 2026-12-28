@@ -40,3 +40,7 @@ Dùng v3/DRIVER-V3.epro2 và v3/README.md. Người dùng chọn giữ BOM, 2 l�
 ## Mốc 8 · V3.1 sửa 10 lỗi Physical Error
 
 Đã khớp mã e4, e5, e6, e8, e10, e33, e43, e70, e87, e145. Giới hạn 10 track này ở 2,50 mm và bổ sung 10 FILL cùng net, cùng lớp để duy trì gần đủ tiết diện đồng. Không thay đổi giới hạn EasyEDA 0,127–2,54 mm. Đọc lại 4.211 track của DRIVER-V3.1.epro2, bề rộng 0,18–2,50 mm. 213 mạng liên tục cả khi bỏ qua FILL. Cần chạy lại DRC thực tế và kiểm tra riêng khoảng cách 85 V.
+
+## Mốc 9 · V3.2 đổi tên theo chân tín hiệu
+
+Mở v3/named/DRIVER-V3.2.epro2. Tra 155 tên đã đổi ở v3/named/nets.csv, toàn bộ 213 mạng ở v3/named/connectivity.csv. Ưu tiên tên chân nhận, thêm mã linh kiện để phân biệt các kênh. Khi không rõ hướng, dùng chân có tên hoặc mã linh kiện và số chân. Tách riêng U1_VDD_P5, U1_VDD_P43 và U1_VDD_P59 như sơ đồ gốc. Đã cập nhật 144 thuộc tính NET trên dây schematic (ẩn chữ để tránh đè lên hình) và 22 nhãn cổng. Không thay đổi hình học đồng. Từ thư mục gốc chạy `PYTHONPATH=v3 python v3/named/rename.py` rồi `python v3/audit.py v3/named/DRIVER-V3.2.epro2 v3/named/nets.csv` với Shapely 2. Kiểm tra hình học không thấy hở, chập hoặc đồng rời. Cần kiểm tra đồng bộ schematic và DRC trong EasyEDA Pro. Vẫn giữ footprint Q2–Q9 với khe 0,54 mm so với yêu cầu 1,25 mm.
