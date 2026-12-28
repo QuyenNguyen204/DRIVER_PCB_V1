@@ -54,3 +54,7 @@ Tạo lại từ thư mục gốc với openpyxl và Shapely 2 bằng `python v3
 ## Mốc 11 · Mục tiêu 15 A liên tục mỗi pha
 
 Xem v3/power/README.md và DRIVER-V3.4-TEST.epro2. Tăng đồng cục bộ chưa đạt yêu cầu. Chờ duyệt thay đổi BOM và footprint, đặc biệt cảm biến U10/U15, đầu nối U5/CN5 và pad Q2–Q9. Chưa được sản xuất.
+
+## Mốc 12 · V3.5 giữ mã linh kiện gốc
+
+Xem v3/sync/README.md. Đối chiếu đủ 298 mã và Unique ID, kiểm tra 213 net liên tục trên cả hai bản. Bản MCU giữ 54 thay đổi tên liên quan bảng tín hiệu và CN7, bản Original phục hồi toàn bộ tên gốc. Chưa có danh sách chênh lệch Import Changes của EasyEDA. Không đổi hình học V3.4 TEST. Mục tiêu tải hiện tại 6 A mỗi pha, đỉnh 15 A trong 100 ms, chưa biết chu kỳ lặp.
