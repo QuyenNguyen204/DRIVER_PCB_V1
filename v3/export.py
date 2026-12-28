@@ -30,7 +30,20 @@ for j,(x,y) in enumerate(holes,1):
  h=dict(type='POLY',ticket=ticket+j,id=f'b04403000000000{j}')
  d=dict(partitionId='',groupId=0,netName='',layerId=11,width=mil(.1),path=['CIRCLE',mil(x),mil(-y),mil(1.6)],locked=False,zIndex=-1,polyType='BOARD_OUTLINE')
  lines[outline]+='\n'+encode(h)+'||'+encode(d)+'|'
-for j,(t,n,l,w,x,y,a,b) in enumerate(routes(num),10):
+def physical_routes():
+ # The project permits 5–100 mil tracks. Preserve the wider copper as a
+ # same-net solid area, inset 3 µm to account for the 0.2 mil fill stroke.
+ for t,n,l,w,x,y,a,b in routes(num):
+  if t=='L':
+   if w>2.54:
+    area=LineString([(x,y),(a,b)]).buffer(w/2-.003,quad_segs=32)
+    fills.append((n,l,list(area.exterior.coords)))
+    w=2.50
+   assert .127<=w<=2.54
+  yield t,n,l,w,x,y,a,b
+
+physical=list(physical_routes())
+for j,(t,n,l,w,x,y,a,b) in enumerate(physical,10):
  h=dict(type='VIA' if t=='V' else 'LINE',ticket=ticket+j,id=f'c2{num:02x}{j:012x}')
  d=dict(partitionId='',groupId=0,netName=n,locked=False,zIndex=-1,specialColor=None)
  if t=='V':
@@ -43,7 +56,7 @@ for m,(n,l,coords) in enumerate(fills,1):
  for x,y in coords[1:]:path.extend([mil(x),mil(-y)])
  d=dict(partitionId='',groupId=0,netName=n,layerId=l,width=0.2,fillStyle='SOLID',path=[path],locked=False,zIndex=-1,isBridgingCopper=False,networkList=[],refs=[])
  lines[outline]+='\n'+encode(h)+'||'+encode(d)+'|'
-out='v3/DRIVER-V3.epro2' 
+out='v3/DRIVER-V3.1.epro2' 
 with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as w:
  for f in z.namelist():w.writestr(f,'\n'.join(lines).encode() if f=='DRIVER.epru' else z.read(f))
 with zipfile.ZipFile(out) as w:
@@ -65,14 +78,14 @@ with zipfile.ZipFile(out) as w:
 print(num,len(elements))
 for layer in (1,2):
  side='Top' if layer==1 else 'Bottom'
- svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1212" viewBox="0 -6 150 101" font-family="DejaVu Sans,sans-serif" text-anchor="middle">','<rect y="-6" width="150" height="101" fill="#0e1b2e"/>',f'<text x="75" y="-2" fill="white" font-size="2.6">DRIVER   /   V3   ·   {side}   ·   150 × 90 mm   ·   Nhìn từ trên</text>','<rect width="150" height="90" fill="#112f36" stroke="#74baa2" stroke-width=".24"/>']
+ svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1212" viewBox="0 -6 150 101" font-family="DejaVu Sans,sans-serif" text-anchor="middle">','<rect y="-6" width="150" height="101" fill="#0e1b2e"/>',f'<text x="75" y="-2" fill="white" font-size="2.6">DRIVER   /   V3.1   ·   {side}   ·   150 × 90 mm   ·   Nhìn từ trên</text>','<rect width="150" height="90" fill="#112f36" stroke="#74baa2" stroke-width=".24"/>']
  for x,y in holes:svg.append(f'<circle cx="{x}" cy="{y}" r="1.6" fill="#010c11" stroke="#76acb7" stroke-width=".12"/>')
  for n,l,coords in fills:
   if l==layer:
    points=' '.join(f'{x:.4f},{y:.4f}' for x,y in coords)
    color='#ff735d' if n=='+85V' else '#7fb0bb' if n=='GND' else '#ffbc50'
    svg.append(f'<polygon fill="{color}" opacity=".8" points="{points}"><title>{n}</title></polygon>')
- for t,n,l,w,x,y,a,b in routes(num):
+ for t,n,l,w,x,y,a,b in physical:
   if not l&layer:continue
   color='#ff735d' if n=='+85V' else '#ffbc50' if n in hv else '#7fb0bb' if n=='GND' else '#ad96fa' if n.startswith('+') else '#59c997' if layer==1 else '#52bbf3'
   if t=='L':svg.append(f'<path d="M{x} {y}L{a} {b}" stroke="{color}" stroke-width="{w}" stroke-linecap="round"><title>{n} · {w} mm</title></path>')

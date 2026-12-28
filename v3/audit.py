@@ -3,7 +3,7 @@ from data import *
 import shapely as sh
 from shapely import Point,LineString,box,Polygon,STRtree
 import sys
-archive=zipfile.ZipFile(sys.argv[1] if len(sys.argv)>1 else 'v3/DRIVER-V3.epro2')
+archive=zipfile.ZipFile(sys.argv[1] if len(sys.argv)>1 else 'v3/DRIVER-V3.1.epro2')
 assert archive.testzip() is None
 raw=archive.read('DRIVER.epru').decode().split('\n')
 for typ in ('PAD_NET','NET','PAD'):
@@ -70,5 +70,7 @@ def audit(fill,shrink=0):
    w=csv.writer(f,lineterminator='\n');w.writerow(['Net','Pads','Copper groups','References'])
    for n,v in sorted(groups.items()):w.writerow([n,sum(map(len,v.values())),len(v),' | '.join(' '.join(g) for g in v.values())])
  return not opened and not shorts and not detached and len(groups)==213
-print(kind)
+widths=[d['width']*mm for t,d in objects if t=='LINE']
+print(kind, min(widths),max(widths))
+assert all(.127<=w<=2.54 for w in widths)
 assert all([audit(False),audit(True),audit(False,.025)])

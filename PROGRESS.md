@@ -36,3 +36,7 @@ Từ repair490, giữ R16 tại X36,8 mm và hướng Bottom 180°. Đưa 12 t�
 ## Mốc 7 · V3 nối đủ trong mô hình tệp xuất
 
 Dùng v3/DRIVER-V3.epro2 và v3/README.md. Người dùng chọn giữ BOM, 2 lớp, không cầu dây, giữ footprint Q2–Q9 để kiểm tra. Đã sửa việc cắt đường quá sớm gần pad tròn, pad oval và TP. Kết quả v3/audit.py trên tệp xuất là 213 mạng nối đủ, 0 chập khác mạng, 0 đoạn rời. 617 via, 26 FILL. Chờ EasyEDA xác nhận kết nối V3 và kiểm tra các khoảng cách, đặc biệt vùng 85 V. Chưa phê duyệt sản xuất.
+
+## Mốc 8 · V3.1 sửa 10 lỗi Physical Error
+
+Đã khớp mã e4, e5, e6, e8, e10, e33, e43, e70, e87, e145. Giới hạn 10 track này ở 2,50 mm và bổ sung 10 FILL cùng net, cùng lớp để duy trì gần đủ tiết diện đồng. Không thay đổi giới hạn EasyEDA 0,127–2,54 mm. Đọc lại 4.211 track của DRIVER-V3.1.epro2, bề rộng 0,18–2,50 mm. 213 mạng liên tục cả khi bỏ qua FILL. Cần chạy lại DRC thực tế và kiểm tra riêng khoảng cách 85 V.
