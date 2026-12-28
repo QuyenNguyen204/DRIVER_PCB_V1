@@ -58,3 +58,7 @@ Xem v3/power/README.md và DRIVER-V3.4-TEST.epro2. Tăng đồng cục bộ chư
 ## Mốc 12 · V3.5 giữ mã linh kiện gốc
 
 Xem v3/sync/README.md. Đối chiếu đủ 298 mã và Unique ID, kiểm tra 213 net liên tục trên cả hai bản. Bản MCU giữ 54 thay đổi tên liên quan bảng tín hiệu và CN7, bản Original phục hồi toàn bộ tên gốc. Chưa có danh sách chênh lệch Import Changes của EasyEDA. Không đổi hình học V3.4 TEST. Mục tiêu tải hiện tại 6 A mỗi pha, đỉnh 15 A trong 100 ms, chưa biết chu kỳ lặp.
+
+## Mốc 13 · V3.6 MCU
+
+Dùng v36/DRIVER-V3.6-MCU.epro2. Đổi đường +85 V theo U5.1 → C25.1 → C26.1 → bus Top 4 mm. Đã đi lại 10 cặp RC về U1 trên Top. Xem v36/Review.pdf, RC.csv và README.md để biết giới hạn. Lời giải đã lưu trong v36/solution. Chưa duyệt sản xuất.

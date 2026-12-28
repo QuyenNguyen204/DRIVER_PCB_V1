@@ -51,13 +51,16 @@ def geometry(fill,shrink=0):
   shapes.append(g.buffer(-shrink) if shrink else g);layers.append(l);names.append(n);ids.append(r)
  for r,c in parts.items():
   f=fp[r] if r in fp else docs[docs[attrs[refs[r]]['Device']][1][2]['attributes']['Footprint']]
-  assert c['angle']==(180 if c['layerId']==2 else 0)
+  assert c['angle']%90==0 and (c['layerId']==1 or c['angle']==180)
   for t,k,d,i in f:
    if t!='PAD':continue
-   x=(c['x']+(-1 if c['angle'] else 1)*d['centerX'])*mm
-   y=-(c['y']+d['centerY'])*mm
+   dx,dy=d['centerX'],d['centerY']
+   if c['layerId']==2:dy=-dy
+   for _ in range(int(c['angle']/90)%4):dx,dy=-dy,dx
+   x=(c['x']+dx)*mm
+   y=-(c['y']+dy)*mm
    pad=d['defaultPad'];w=pad['width']*mm/2;h=pad['height']*mm/2
-   if d['padAngle']%180:w,h=h,w
+   if (d['padAngle']+c['angle'])%180:w,h=h,w
    if pad['padType']=='RECT':g=box(x-w,y-h,x+w,y+h)
    elif pad['padType']=='OVAL' and w!=h:
     a=w-min(w,h);b=h-min(w,h)
