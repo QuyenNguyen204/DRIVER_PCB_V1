@@ -66,3 +66,7 @@ Dùng v36/DRIVER-V3.6-MCU.epro2. Đổi đường +85 V theo U5.1 → C25.1 → 
 ## Mốc 14 · V3.7 MCU
 
 Dùng v37/DRIVER-V3.7-MCU.epro2 và v37/solution. Dịch D4, C2, P1 và đi lại dây. Mô hình đo D4–RA2 0,214 mm và P1–D1 0,2538 mm. Giữ vị trí CN1–CN13. Xem v37/Clearance.pdf và v37/README.md. Chờ xác nhận DRC EasyEDA, chưa duyệt sản xuất.
+
+## Mốc 15 · V3.8 MCU
+
+v38/DRIVER-V3.8-MCU.epro2 dùng FILL GND trên hai lớp, nối sao tại C24. Kiểm tra 213 net liên tục. Xem v38/README.md, GND.pdf và exceptions.csv. Còn vướng khoảng cách cao áp, cổ đồng GND, đường hồi dưới MCU và kiểm tra DRC EasyEDA. Chưa duyệt cấp điện hay sản xuất.

@@ -4,7 +4,7 @@ from pathlib import Path
 import shapely as sh
 from shapely import Point,LineString,Polygon,box,STRtree
 import numpy as np
-version='3.7' if sys.argv[1:]==['--v37'] else '3.6'
+version={'--v37':'3.7','--v38':'3.8'}.get(sys.argv[1] if len(sys.argv)>1 else '', '3.6')
 out=Path('v'+version.replace('.',''))
 src='v3/sync/MCU/DRIVER-V3.5-MCU.epro2'
 sys.argv=[sys.argv[0],src,'v3/sync/MCU/nets.csv']
@@ -41,7 +41,7 @@ def add(row,fix):
  geom=Point(x,y) if t=='V' else LineString([(x,y),(a,b)])
  routes.append([t,name,int(layer),w,x,y,a,b,geom,fix])
  g.append(geom.buffer(w/2));l.append(int(layer));n.append(name);ids.append(row.strip())
-for row in open('v36/fixed'):add(row,True)
+for row in open('v38/fixed' if version=='3.8' else 'v36/fixed'):add(row,True)
 limit=len(g)
 for row in open(out/'solution'):
  if not row.startswith('#'):add(row,False)
@@ -134,5 +134,5 @@ for row in au.raw:
  result.append(row)
 assert inserted
 assert not bad, 'copper clearance below 0.18 mm'
-with zipfile.ZipFile(out/f'DRIVER-V{version}-MCU.epro2','w') as dst:
+with zipfile.ZipFile(out/('base.epro2' if version=='3.8' else f'DRIVER-V{version}-MCU.epro2'),'w') as dst:
  for item in au.archive.infolist():dst.writestr(item,'\n'.join(result).encode() if item.filename=='DRIVER.epru' else au.archive.read(item))
