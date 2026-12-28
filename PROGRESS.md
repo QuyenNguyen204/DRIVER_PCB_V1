@@ -32,3 +32,7 @@ Tệp thử mới v2/DRIVER-V2-2-repair490.epro2 kế thừa padfix. Dời R16 t
 ## Mốc 6 · V3 thử đi lại hai lớp
 
 Từ repair490, giữ R16 tại X36,8 mm và hướng Bottom 180°. Đưa 12 tụ quanh U1 xuống mặt dưới. Di chuyển R45, R46, C37 về gần U15. Bộ tìm đường tháo nhánh tranh chấp, tăng chi phí qua vị trí đó và đi lại. Chưa phát hành. Các tệp tạm từ bộ giải có thể còn giao đồng, phải lọc và kiểm tra trước khi xuất.
+
+## Mốc 7 · V3 nối đủ trong mô hình tệp xuất
+
+Dùng v3/DRIVER-V3.epro2 và v3/README.md. Người dùng chọn giữ BOM, 2 lớp, không cầu dây, giữ footprint Q2–Q9 để kiểm tra. Đã sửa việc cắt đường quá sớm gần pad tròn, pad oval và TP. Kết quả v3/audit.py trên tệp xuất là 213 mạng nối đủ, 0 chập khác mạng, 0 đoạn rời. 617 via, 26 FILL. Chờ EasyEDA xác nhận kết nối V3 và kiểm tra các khoảng cách, đặc biệt vùng 85 V. Chưa phê duyệt sản xuất.
