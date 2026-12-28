@@ -62,3 +62,7 @@ Xem v3/sync/README.md. Đối chiếu đủ 298 mã và Unique ID, kiểm tra 21
 ## Mốc 13 · V3.6 MCU
 
 Dùng v36/DRIVER-V3.6-MCU.epro2. Đổi đường +85 V theo U5.1 → C25.1 → C26.1 → bus Top 4 mm. Đã đi lại 10 cặp RC về U1 trên Top. Xem v36/Review.pdf, RC.csv và README.md để biết giới hạn. Lời giải đã lưu trong v36/solution. Chưa duyệt sản xuất.
+
+## Mốc 14 · V3.7 MCU
+
+Dùng v37/DRIVER-V3.7-MCU.epro2 và v37/solution. Dịch D4, C2, P1 và đi lại dây. Mô hình đo D4–RA2 0,214 mm và P1–D1 0,2538 mm. Giữ vị trí CN1–CN13. Xem v37/Clearance.pdf và v37/README.md. Chờ xác nhận DRC EasyEDA, chưa duyệt sản xuất.

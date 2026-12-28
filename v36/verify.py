@@ -4,7 +4,8 @@ from reportlab.pdfgen.canvas import Canvas
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.colors import HexColor
-out=Path('v36')
+out=Path(sys.argv[1]).parent
+version=Path(sys.argv[1]).stem.split('-')[1]
 g,l,n,ids,P=geometry(True)
 tree=STRtree(g)
 for i,j in zip(*tree.query(g,predicate='dwithin',distance=.18)):
@@ -84,7 +85,7 @@ def view(x,y,w,h,a,b,k,power):
     x0,y0=g[i].centroid.coords[0]
     if mask.covers(Point(x0,y0)):
      c.setFillColor(HexColor('#ffcf70'));c.circle(X(x0),880-Y(y0),.29*k,stroke=0,fill=1)
-text(40,45,'DRIVER   /   V3.6 MCU     •     150 × 90 mm     •     BẢN KIỂM TRA',17)
+text(40,45,f'DRIVER   /   {version} MCU     •     150 × 90 mm     •     BẢN KIỂM TRA',17)
 text(40,88,'Nguồn +85 V và vị trí bộ lọc tín hiệu quanh U1',30)
 view(40,115,1220,150,0,0,9.6,True)
 for x in [19,51,83,115]:text(X(x),Y(12.4),'Q'+str(2+(x-19)//16),15,mid=True)
