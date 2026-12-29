@@ -21,6 +21,8 @@ Mức độ tin cậy: ✅ đã kiểm chứng · 🧮 tính toán, chưa đo ·
 - Phân 13 nhóm chức năng, xem `pcb_150x90/phan_vung.png`.
 - 8 MOSFET một hàng sát mép dưới, bước 15 mm, lưng quay ra mép để bắt chung thanh nhôm.
 - Mỗi nửa cầu là một ô lặp lại rộng 30 mm: MOSFET, trở Gate, tụ bootstrap, IC driver.
+- Tụ 85 V (`C25`, `C26`, `C29`) đặt ngay trên hàng MOSFET, chân + nằm trên bus +85V và chân − nằm trên bus GND, để vòng dòng đóng cắt ngắn.
+- ❓ Điểm yếu của V2: hai tụ hóa đều ở nửa phải. Nửa cầu `Q7/Q6` cách `C26` khoảng 38 mm và cách tụ hóa gần nhất `C29` khoảng 68 mm (đo theo cực D của `Q6`). Nên đổi chỗ `C29` và `C26`, hoặc thêm một tụ gốm cao áp cho mỗi nửa cầu (phải sửa sơ đồ).
 - Cảm biến Hall đặt ở ranh giới vùng công suất và vùng điều khiển; không có đồng dưới bụng IC.
 - ✅ Tụ lọc RC cách chân IC 1.9–6.4 mm trên bản V2.
 - ✅ Tổng chiều dài connector khoảng 220 mm nên không thể xếp hết một hàng trên cạnh 150 mm. Giải pháp: 2 hàng ở cạnh trên, `CN1` và `CN7` ở cạnh trái.
@@ -65,3 +67,4 @@ Mức độ tin cậy: ✅ đã kiểm chứng · 🧮 tính toán, chưa đo ·
 | Ngày | Nội dung |
 | :--- | :--- |
 | 2026-12-29 | Tạo file. Ghi kiến thức từ bản 150 × 90 mm, xuất `.epro2`, sửa 44 lỗi Device to Device (V2), ảnh phân vùng. |
+| 2026-12-29 | Thêm lý do đặt tụ 85 V và điểm yếu phân bố tụ ở nửa cầu bên trái. |
