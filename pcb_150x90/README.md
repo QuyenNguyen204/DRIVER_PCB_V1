@@ -1,10 +1,23 @@
 # PCB DRIVER 150 × 90 mm, 2 lớp, 1 oz
 
 Thiết kế lại từ 3 sơ đồ `SCH_*.svg`, file BOM và `DESIGN_RULES.md`.
-Không sử dụng `ProPrj_DRIVER_2026-12-25_V4.epro2`, `PROGRESS.md` và thư mục `layout/`.
+`ProPrj_DRIVER_2026-12-25_V4.epro2` chỉ dùng làm khung để xuất file EasyEDA (sơ đồ, footprint, số chân, tên net);
+không lấy cách bố trí cũ. Không sử dụng `PROGRESS.md` và thư mục `layout/`.
+
+## Mở bằng EasyEDA Pro
+
+1. Mở `DRIVER_150x90.epro2` như một dự án **mới**, không ghi đè dự án cũ. Mở `PCB1`.
+2. Chạy `Design -> Check DRC`.
+3. Vùng đồng được lưu dạng **Fill cố định**, không phải Copper Region. Nếu di chuyển linh kiện hoặc dây, phải sửa Fill hoặc vẽ lại vùng phủ đồng.
+
+File đã được đọc ngược lại bằng một chương trình độc lập và kiểm tra (213 net liền mạch, khe hở nhỏ nhất 0.18 mm,
+danh sách net giống hệt dự án gốc), nhưng **chưa được mở thử trong EasyEDA Pro**.
+Ngoài `PCB1`, chỉ footprint `TO-220F-3` thay đổi: pad 2.0 x 2.0 mm thành oval 1.6 x 2.6 mm để tăng khe hở cao áp từ 0.54 lên 0.94 mm.
+Không bấm cập nhật footprint này từ thư viện.
 
 | File | Nội dung |
 | :--- | :--- |
+| **`DRIVER_150x90.epro2`** | Dự án EasyEDA Pro: sơ đồ gốc + PCB mới |
 | `DRIVER_150x90.kicad_pcb` (+ `.kicad_pro`, `.kicad_dru`) | Bo mạch hoàn chỉnh, định dạng KiCad 7 |
 | `DRIVER_150x90_gerber.zip` | Gerber + file khoan |
 | `pick_place.csv`, `assembly_top.pdf` | Tọa độ gắn linh kiện, bản vẽ lắp ráp |
@@ -41,7 +54,7 @@ Không sử dụng `ProPrj_DRIVER_2026-12-25_V4.epro2`, `PROGRESS.md` và thư m
 
 ## Bắt buộc xem lại trước khi đặt mạch
 
-1. **Footprint lấy từ thư viện KiCad theo kích thước trong tên BOM**, chưa đối chiếu với footprint EasyEDA. In 1:1 và ướm linh kiện thật, nhất là `CN1–CN13`, `CN5`, `U5` (cả thứ tự chân), `SW1/SW2`, `U27/U28`, `Q2–Q9`.
+1. **Footprint** là footprint trong dự án EasyEDA của bạn. Vẫn nên in 1:1 và ướm linh kiện thật, nhất là `CN1–CN13`, `CN5`, `U5`, `SW1/SW2`, `U27/U28`.
 2. **`U10/U15` TMCS1101A3 chỉ đo tới khoảng ±11.5 A** (200 mV/A, nguồn 5 V) nên sẽ bão hòa ở 12 A. Cân nhắc bản A2 (100 mV/A, khoảng ±23 A), cùng footprint; phải đổi hệ số trong firmware.
 3. **`C25/C29` 47 µF/100 V**: điện áp dự trữ so với 85 V chỉ 15 % và khả năng chịu dòng gợn của tụ cỡ này nhỏ hơn nhiều so với 6 A. Nên có thêm tụ bulk ngoài và kiểm tra quá áp khi động cơ hãm.
 4. **`U35`**: mã `TC74VHCT244AFT` theo cách đặt tên của Toshiba là TSSOP-20, trong khi BOM ghi SOP-20 5.3 mm. Bo đang dùng SOP-20 theo BOM. Đổi mã linh kiện hoặc đổi footprint.
@@ -53,5 +66,5 @@ Không sử dụng `ProPrj_DRIVER_2026-12-25_V4.epro2`, `PROGRESS.md` và thư m
 - Trong mỗi nhánh cao, các net cùng nổi theo pha (VS/HO/VB/Gate) cách nhau tối thiểu 0.25 mm; chân NC cách net cao áp tối thiểu 0.3 mm (khai báo trong `.kicad_dru`).
 - Mặt GND dưới bụng `U1` có một số đoạn dây ngắn cắt qua, không liền tuyệt đối.
 - `CN2, CN3, CN4, CN6` nằm ngay sau hàng connector ngoài, khoảng hở tới connector khác nhỏ hơn 2 mm.
-- 67 tên linh kiện (chủ yếu 0603, và `CN11`) không đủ chỗ in lụa, xem `assembly_top.pdf`.
+- 48 tên linh kiện (chủ yếu 0603, và `CN11`) không đủ chỗ in lụa, xem `assembly_top.pdf`.
 - Chưa thêm teardrop và chưa khớp riêng chiều dài cặp RS422.

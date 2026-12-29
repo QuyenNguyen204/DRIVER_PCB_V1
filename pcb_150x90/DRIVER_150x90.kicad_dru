@@ -2,6 +2,9 @@
 (rule "unconnected package pin next to floating high side"
  (condition "(A.NetClass == 'HV_GATE' || A.NetClass == 'HV_POWER') && B.Type == 'Pad' && B.NetName == ''")
  (constraint clearance (min 0.3mm)))
+(rule "R1 own pads"
+ (condition "(A.NetName == '+85V' || A.NetName == 'N_R5_1') && B.NetName == 'N_R1_1' && A.Type == 'Pad' && B.Type == 'Pad'")
+ (constraint clearance (min 0.6mm)))
 (rule "floating high side 0"
  (condition "(A.NetName == 'N_C39_2' || A.NetName == 'N_D10_1' || A.NetName == 'N_D10_3' || A.NetName == 'N_R49_1' || A.NetName == 'PM_B+') && (B.NetName == 'N_C39_2' || B.NetName == 'N_D10_1' || B.NetName == 'N_D10_3' || B.NetName == 'N_R49_1' || B.NetName == 'PM_B+')")
  (constraint clearance (min 0.25mm)))
