@@ -55,7 +55,7 @@
     "schematic_color": "rgba(0, 0, 0, 0.000)",
     "wire_width": 6,
     "name": "Default",
-    "clearance": 0.18,
+    "clearance": 0.179,
     "track_width": 0.22,
     "via_diameter": 0.6,
     "via_drill": 0.3

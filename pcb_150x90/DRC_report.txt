@@ -1,7 +1,11 @@
 ** Drc report for DRIVER_150x90.kicad_pcb **
-** Created on 2026-12-29 06:19:04 **
+** Created on 2026-12-29 06:36:47 **
 
-** Found 0 DRC violations **
+** Found 1 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; Severity: warning
+    @(4.4000 mm, 10.1500 mm): Footprint CN1
+    @(22.5500 mm, 4.5000 mm): Footprint CN11
 
 ** Found 0 unconnected pads **
 
