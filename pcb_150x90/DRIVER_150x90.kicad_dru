@@ -1,0 +1,19 @@
+(version 1)
+(rule "unconnected package pin next to floating high side"
+ (condition "(A.NetClass == 'HV_GATE' || A.NetClass == 'HV_POWER') && B.Type == 'Pad' && B.NetName == ''")
+ (constraint clearance (min 0.3mm)))
+(rule "R1 own pads"
+ (condition "(A.NetName == '+85V' || A.NetName == 'N_R5_1') && B.NetName == 'N_R1_1' && A.Type == 'Pad' && B.Type == 'Pad'")
+ (constraint clearance (min 0.6mm)))
+(rule "floating high side 0"
+ (condition "(A.NetName == 'N_C39_2' || A.NetName == 'N_D10_1' || A.NetName == 'N_D10_3' || A.NetName == 'N_R49_1' || A.NetName == 'PM_B+') && (B.NetName == 'N_C39_2' || B.NetName == 'N_D10_1' || B.NetName == 'N_D10_3' || B.NetName == 'N_R49_1' || B.NetName == 'PM_B+')")
+ (constraint clearance (min 0.25mm)))
+(rule "floating high side 1"
+ (condition "(A.NetName == 'N_C44_1' || A.NetName == 'N_C44_2' || A.NetName == 'N_D12_1' || A.NetName == 'N_D12_3' || A.NetName == 'N_R56_1' || A.NetName == 'PM_B-') && (B.NetName == 'N_C44_1' || B.NetName == 'N_C44_2' || B.NetName == 'N_D12_1' || B.NetName == 'N_D12_3' || B.NetName == 'N_R56_1' || B.NetName == 'PM_B-')")
+ (constraint clearance (min 0.25mm)))
+(rule "floating high side 2"
+ (condition "(A.NetName == 'N_C34_1' || A.NetName == 'N_C34_2' || A.NetName == 'N_CN5_3' || A.NetName == 'N_D8_1' || A.NetName == 'N_D8_3' || A.NetName == 'N_R40_1') && (B.NetName == 'N_C34_1' || B.NetName == 'N_C34_2' || B.NetName == 'N_CN5_3' || B.NetName == 'N_D8_1' || B.NetName == 'N_D8_3' || B.NetName == 'N_R40_1')")
+ (constraint clearance (min 0.25mm)))
+(rule "floating high side 3"
+ (condition "(A.NetName == 'N_C28_1' || A.NetName == 'N_C28_2' || A.NetName == 'N_D6_1' || A.NetName == 'N_D6_3' || A.NetName == 'N_R31_1') && (B.NetName == 'N_C28_1' || B.NetName == 'N_C28_2' || B.NetName == 'N_D6_1' || B.NetName == 'N_D6_3' || B.NetName == 'N_R31_1')")
+ (constraint clearance (min 0.25mm)))
