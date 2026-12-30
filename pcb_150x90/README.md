@@ -25,6 +25,9 @@ Không bấm cập nhật footprint này từ thư viện.
 | `preview_top.png`, `preview_bottom.png`, `preview_placement.png` | Ảnh xem nhanh (mặt dưới nhìn xuyên từ trên) |
 | `DRC_report.txt` | Báo cáo DRC |
 
+`preview_placement.png` và `assembly_top.pdf` vẽ thân connector theo thư viện KiCad, **lớn hơn** thân theo footprint EasyEDA, nên `CN4`/`CN6`, `CN3`/`U2`, `CN2`/`Q1` trông như chồng nhau.
+Theo footprint EasyEDA của mã `A2503WV-xxP` trong BOM thì không chồng, khe `CN4`–`CN6` khoảng 0.5 mm. Nên ướm hai connector này cùng đầu cắm thật trên bản in 1:1.
+
 ## Yêu cầu và kết quả
 
 | Yêu cầu | Kết quả |

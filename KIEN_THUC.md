@@ -36,6 +36,7 @@ Mức độ tin cậy: ✅ đã kiểm chứng · 🧮 tính toán, chưa đo ·
 - Giữ toàn bộ linh kiện ở mặt trên: đưa xuống mặt dưới sẽ cắt mặt GND và phải lắp ráp hai mặt.
 - Cảm biến Hall đặt ở ranh giới vùng công suất và vùng điều khiển; không có đồng dưới bụng IC.
 - ✅ Tụ lọc RC cách chân IC 1.8–8.7 mm trên V3 (V2: 1.9–6.4 mm, chen chúc hơn).
+- ❓ `CN4`/`CN6` (`A2503WV-02P`) chỉ cách nhau khoảng 0.5 mm theo footprint EasyEDA. Khung connector của KiCad rộng hơn nên ảnh lắp ráp KiCad trông như chồng nhau. Cần ướm với đầu cắm thật.
 - ✅ Tổng chiều dài connector khoảng 220 mm nên không thể xếp hết một hàng trên cạnh 150 mm. Giải pháp: 2 hàng ở cạnh trên, `CN1` và `CN7` ở cạnh trái.
 
 ## 3. Đi dây và chịu dòng
