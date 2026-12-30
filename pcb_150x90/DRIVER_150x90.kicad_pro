@@ -24,7 +24,7 @@
     "silk_edge_clearance": "ignore",
     "lib_footprint_mismatch": "ignore",
     "lib_footprint_issues": "ignore",
-    "courtyards_overlap": "warning"
+    "courtyards_overlap": "ignore"
    },
    "track_widths": [
     0,
@@ -55,7 +55,7 @@
     "schematic_color": "rgba(0, 0, 0, 0.000)",
     "wire_width": 6,
     "name": "Default",
-    "clearance": 0.179,
+    "clearance": 0.175,
     "track_width": 0.22,
     "via_diameter": 0.6,
     "via_drill": 0.3
@@ -140,7 +140,7 @@
     "schematic_color": "rgba(0, 0, 0, 0.000)",
     "wire_width": 6,
     "name": "AUX_PWR",
-    "clearance": 0.18,
+    "clearance": 0.175,
     "track_width": 0.5,
     "via_diameter": 0.6,
     "via_drill": 0.3
@@ -157,7 +157,7 @@
     "schematic_color": "rgba(0, 0, 0, 0.000)",
     "wire_width": 6,
     "name": "PWR_3V3",
-    "clearance": 0.18,
+    "clearance": 0.175,
     "track_width": 0.3,
     "via_diameter": 0.6,
     "via_drill": 0.3

@@ -22,9 +22,14 @@ Mức độ tin cậy: ✅ đã kiểm chứng · 🧮 tính toán, chưa đo ·
 - 8 MOSFET một hàng sát mép dưới, bước 15 mm, lưng quay ra mép để bắt chung thanh nhôm.
 - Mỗi nửa cầu là một ô lặp lại rộng 30 mm: MOSFET, trở Gate, tụ bootstrap, IC driver.
 - Tụ 85 V (`C25`, `C26`, `C29`) đặt ngay trên hàng MOSFET, chân + nằm trên bus +85V và chân − nằm trên bus GND, để vòng dòng đóng cắt ngắn.
-- ❓ Điểm yếu của V2: hai tụ hóa đều ở nửa phải. Nửa cầu `Q7/Q6` cách `C26` khoảng 38 mm và cách tụ hóa gần nhất `C29` khoảng 68 mm (đo theo cực D của `Q6`). Nên đổi chỗ `C29` và `C26`, hoặc thêm một tụ gốm cao áp cho mỗi nửa cầu (phải sửa sơ đồ).
+- ✅ V2 dồn hai tụ hóa về nửa phải, cầu `Q7/Q6` cách tụ gần nhất 68 mm. V3 đặt `C25` giữa `Q6/Q9`, `C26` giữa hàng, `C29` giữa `Q4/Q3`: mỗi tụ hóa phục vụ hai nửa cầu, xa nhất 22.5 mm.
+- ❓ Tốt hơn nữa là thêm tụ gốm ≥ 200 V cho từng nửa cầu, nhưng phải sửa sơ đồ.
+- `TH1` chuyển sang cạnh `Q7` để nhường chỗ cho `C25`, vẫn sát thanh tản nhiệt.
+- RC lọc xếp chữ L: R nằm dọc đường tín hiệu, C vuông góc tại chân ra của R, chân GND của C ở đầu xa.
+- Chừa sẵn dải 0.95 mm cạnh mỗi linh kiện cho tên: vừa đủ chỗ in chữ 0.8 mm vừa giãn linh kiện.
+- Giữ toàn bộ linh kiện ở mặt trên: đưa xuống mặt dưới sẽ cắt mặt GND và phải lắp ráp hai mặt.
 - Cảm biến Hall đặt ở ranh giới vùng công suất và vùng điều khiển; không có đồng dưới bụng IC.
-- ✅ Tụ lọc RC cách chân IC 1.9–6.4 mm trên bản V2.
+- ✅ Tụ lọc RC cách chân IC 1.8–8.7 mm trên V3 (V2: 1.9–6.4 mm, chen chúc hơn).
 - ✅ Tổng chiều dài connector khoảng 220 mm nên không thể xếp hết một hàng trên cạnh 150 mm. Giải pháp: 2 hàng ở cạnh trên, `CN1` và `CN7` ở cạnh trái.
 
 ## 3. Đi dây và chịu dòng
@@ -35,7 +40,12 @@ Mức độ tin cậy: ✅ đã kiểm chứng · 🧮 tính toán, chưa đo ·
 - Khe hở cao áp giữ ≥ 0.8 mm. Pad MOSFET gốc 2.0 × 2.0 mm chỉ chừa 0.54 mm, đổi thành oval 1.6 × 2.6 mm để có 0.94 mm.
 - GND công suất và GND điều khiển nối nhau tại một cổ 2.5 mm gần `U5`.
 - "Không vuông góc" phải áp dụng cả ở điểm rẽ nhánh chữ T, không chỉ ở góc gấp.
-- ✅ Trên bo 2 lớp mật độ này, mặt GND dưới `U1` không thể liền tuyệt đối; phạt chi phí lớp dưới quanh `U1` giúp giảm số đường cắt.
+- ✅ Mặt GND dưới `U1` không thể liền tuyệt đối trên bo 2 lớp này. Phạt nặng dây mặt dưới quanh `U1` nâng phần đồng liền từ 33 % (V2) lên 72 % (V3).
+- ✅ Thứ tự đi dây hiệu quả: ADC và các nhóm cần đều nhau trước → cụm Gate/bootstrap theo mẫu cố định → tụ bypass → phần còn lại. ADC dưới 3W với PWM giảm từ 3.6 % xuống 0 %.
+- Mỗi net một bề rộng: tín hiệu 0.2, ADC 0.25, 3.3/5/15 V 0.5, 24 V và nút đóng cắt 1.0, Gate 0.5 mm. Nới rộng dây tự động theo chỗ trống làm bề rộng đổi liên tục, không nên dùng.
+- ✅ Via GND hồi dòng phải được giữ chỗ ngay trong lúc đi dây; thêm sau cùng chỉ đạt khoảng 60 %, giữ chỗ trước đạt 84 % (trong 2 mm).
+- Độ dài đều nhau đạt được chủ yếu nhờ bố trí đối xứng, không cần uốn khúc.
+- 🧮 Muốn GND liền hoàn toàn và ít via hơn thì nên dùng bo 4 lớp.
 
 ## 4. File EasyEDA Pro (`.epro2`)
 
@@ -55,6 +65,7 @@ Mức độ tin cậy: ✅ đã kiểm chứng · 🧮 tính toán, chưa đo ·
 
 ## 6. Bài học khi kiểm tra
 
+- ✅ DRC không phát hiện mặt GND bị chia mảnh: có bản DRC 0 lỗi nhưng GND dưới `U1` chỉ dính với mặt chính qua via. Phải đo riêng diện tích đồng GND liền.
 - DRC 0 lỗi chưa đủ. Nên kiểm thêm bằng cách ghép hình đồng thật của từng net rồi co mép lại: cách này đã phát hiện net `EPWM2B` chỉ còn dính nhờ mép đồng chồng nhau.
 - Cảnh báo "track dangling" của KiCad có thể là mối nối thật nằm giữa đường chéo; đừng xóa hàng loạt.
 - Footprint cùng tên giữa KiCad và EasyEDA vẫn lệch pad tới 0.55 mm; phải đi dây theo pad của phần mềm sẽ xuất bản cuối.
@@ -68,3 +79,4 @@ Mức độ tin cậy: ✅ đã kiểm chứng · 🧮 tính toán, chưa đo ·
 | :--- | :--- |
 | 2026-12-29 | Tạo file. Ghi kiến thức từ bản 150 × 90 mm, xuất `.epro2`, sửa 44 lỗi Device to Device (V2), ảnh phân vùng. |
 | 2026-12-29 | Thêm lý do đặt tụ 85 V và điểm yếu phân bố tụ ở nửa cầu bên trái. |
+| 2026-12-30 | V3: đổi vị trí tụ 85 V, RC chữ L, 3W/5W, via GND hồi dòng, bề rộng dây cố định, ghép độ dài; cách đo độ liền của GND. |
