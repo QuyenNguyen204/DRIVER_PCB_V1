@@ -26,6 +26,7 @@ Mức độ tin cậy: ✅ đã kiểm chứng · 🧮 tính toán, chưa đo ·
 - ❓ Tốt hơn nữa là thêm tụ gốm ≥ 200 V cho từng nửa cầu, nhưng phải sửa sơ đồ.
 - `TH1` chuyển sang cạnh `Q7` để nhường chỗ cho `C25`, vẫn sát thanh tản nhiệt.
 - RC lọc xếp chữ L: R nằm dọc đường tín hiệu, C vuông góc tại chân ra của R, chân GND của C ở đầu xa.
+- 🧮 Tần số cắt RC vào ADC: `R14/C6`, `R20/C15`, `R10/C3`, `R11/C4` khoảng 16 kHz; `R24/C16`, `R27/C27` khoảng 80 kHz; `R12/C5` 16 kHz; `R18/C7` 159 kHz. Ở dải này vài mm dây không đổi tác dụng lọc; điều quan trọng là C gần chân ADC, vòng GND ngắn và tránh xa PWM. V3 xa nhất: `C6` 8.7, `C4` 8.1, `C15` 7.8 mm.
 - Chừa sẵn dải 0.95 mm cạnh mỗi linh kiện cho tên: vừa đủ chỗ in chữ 0.8 mm vừa giãn linh kiện.
 - Giữ toàn bộ linh kiện ở mặt trên: đưa xuống mặt dưới sẽ cắt mặt GND và phải lắp ráp hai mặt.
 - Cảm biến Hall đặt ở ranh giới vùng công suất và vùng điều khiển; không có đồng dưới bụng IC.
@@ -80,3 +81,4 @@ Mức độ tin cậy: ✅ đã kiểm chứng · 🧮 tính toán, chưa đo ·
 | 2026-12-29 | Tạo file. Ghi kiến thức từ bản 150 × 90 mm, xuất `.epro2`, sửa 44 lỗi Device to Device (V2), ảnh phân vùng. |
 | 2026-12-29 | Thêm lý do đặt tụ 85 V và điểm yếu phân bố tụ ở nửa cầu bên trái. |
 | 2026-12-30 | V3: đổi vị trí tụ 85 V, RC chữ L, 3W/5W, via GND hồi dòng, bề rộng dây cố định, ghép độ dài; cách đo độ liền của GND. |
+| 2026-12-30 | Thêm tần số cắt các mạch RC vào ADC và lý do không đặt RC ở mặt dưới. |
